@@ -1,0 +1,65 @@
+{
+  "total_count": 3,
+  "artifacts": [
+    {
+      "id": 16716284200,
+      "node_id": "MDg6QXJ0aWZhY3QxNjcxNjI4NDIwMA==",
+      "name": "NetPulse-unsigned.ipa",
+      "size_in_bytes": 393761,
+      "url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16716284200",
+      "archive_download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16716284200/zip",
+      "expired": false,
+      "digest": "sha256:06132f521528981b3f8abf161df3b406b27313562577f1070630fcb173684319",
+      "created_at": "2026-12-14T04:13:40Z",
+      "updated_at": "2026-12-14T04:13:40Z",
+      "expires_at": "2027-03-14T04:12:29Z",
+      "workflow_run": {
+        "id": 49210631159,
+        "repository_id": 1495749093,
+        "head_repository_id": 1495749093,
+        "head_branch": "main",
+        "head_sha": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7"
+      }
+    },
+    {
+      "id": 16714966539,
+      "node_id": "MDg6QXJ0aWZhY3QxNjcxNDk2NjUzOQ==",
+      "name": "NetPulse-unsigned.ipa",
+      "size_in_bytes": 362886,
+      "url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16714966539",
+      "archive_download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16714966539/zip",
+      "expired": false,
+      "digest": "sha256:9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1",
+      "created_at": "2026-12-14T03:39:45Z",
+      "updated_at": "2026-12-14T03:39:45Z",
+      "expires_at": "2027-03-14T03:38:54Z",
+      "workflow_run": {
+        "id": 49206774271,
+        "repository_id": 1495749093,
+        "head_repository_id": 1495749093,
+        "head_branch": "main",
+        "head_sha": "d1c93426026421de4c7fb68a13746adde16629cc"
+      }
+    },
+    {
+      "id": 16712988813,
+      "node_id": "MDg6QXJ0aWZhY3QxNjcxMjk4ODgxMw==",
+      "name": "NetPulse-unsigned.ipa",
+      "size_in_bytes": 327679,
+      "url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16712988813",
+      "archive_download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16712988813/zip",
+      "expired": false,
+      "digest": "sha256:278ecc967365557d6e489d7b9c4c38b4fdcbc9e1368adc56039d6a21df79df5a",
+      "created_at": "2026-12-14T03:16:27Z",
+      "updated_at": "2026-12-14T03:16:27Z",
+      "expires_at": "2027-03-14T03:15:37Z",
+      "workflow_run": {
+        "id": 49204073031,
+        "repository_id": 1495749093,
+        "head_repository_id": 1495749093,
+        "head_branch": "main",
+        "head_sha": "9a6dbab87199c9f1062aff64eb45b471583d36a8"
+      }
+    }
+  ]
+}

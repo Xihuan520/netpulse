@@ -11,7 +11,7 @@
     "download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16714966539/zip"
   },
   "local_path": "mirror/attachments/github-actions/49206774271-16714966539-NetPulse-unsigned.ipa.zip",
-  "status": "downloaded",
+  "status": "cached",
   "size": 362886,
   "sha256": "9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1",
   "zip": {
@@ -26,5 +26,12 @@
         "crc": "4a7ae836"
       }
     ]
+  },
+  "extracted": {
+    "source_member": "NetPulse-unsigned.ipa",
+    "size": 366213,
+    "sha256": "ab77fa7b52ba948c7c8826422d4a9b8880dd051744d5c14ce65ec8ab8820418e",
+    "path": "/home/user/netpulse-mirror-20261231-200712/work/mirror/attachments/extracted-ipa/run-49206774271/NetPulse-run-49206774271-d1c93426.ipa",
+    "relative_path": "attachments/extracted-ipa/run-49206774271/NetPulse-run-49206774271-d1c93426.ipa"
   }
 }

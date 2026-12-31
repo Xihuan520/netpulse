@@ -1,10 +1,10 @@
 # NetPulse Actions 附件、日志与任务补全报告
 
-- 生成时间：2026-12-31 20:13:01 UTC
+- 生成时间：2026-12-31 20:15:12 UTC
 - 上游：https://github.com/ErelicSeven/netpulse
 - 镜像：https://github.com/Xihuan520/netpulse
-- 补全 Release：https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201216
-- 归档提交：`0a04ee7a73aa881935dfaaf7295e96ef02c620c8`
+- 补全 Release：https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201501
+- 归档提交：`待提交`
 
 ## 结论
 
@@ -17,11 +17,11 @@
 
 ## Actions 制品
 
-| Run | 提交 | 结论 | 制品 ID | 大小 | SHA-256 | ZIP 条目 | 与源码内 IPA 相同 |
-|---:|---|---|---:|---:|---|---:|---|
-| 49210631159 | `5fea3d204b` | success | 16716284200 | 393761 | `06132f521528981b` | 1 | 否/无法校验 |
-| 49206774271 | `d1c9342602` | success | 16714966539 | 362886 | `9e63976f190d286b` | 1 | 是 |
-| 49204073031 | `9a6dbab871` | success | 16712988813 | 327679 | `278ecc967365557d` | 1 | 否/无法校验 |
+| Run | 提交 | 结论 | 制品 ID | 大小 | 外层 ZIP SHA-256 | ZIP 条目 | 内部 IPA SHA-256 | 与源码内 IPA 相同 |
+|---:|---|---|---:|---:|---|---:|---|---|
+| 49210631159 | `5fea3d204b` | success | 16716284200 | 393761 | `06132f521528981b` | 1 | `9804e4dbbe650c7a` | 否/无法校验 |
+| 49206774271 | `d1c9342602` | success | 16714966539 | 362886 | `9e63976f190d286b` | 1 | `ab77fa7b52ba948c` | 是 |
+| 49204073031 | `9a6dbab871` | success | 16712988813 | 327679 | `278ecc967365557d` | 1 | `5683f313e68857ad` | 否/无法校验 |
 
 ## 源码仓库内已跟踪二进制
 
@@ -29,7 +29,10 @@
 - 大小：**362886 bytes**
 - SHA-256：`9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1`
 - ZIP 校验：通过，条目数：1
-- Release 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201216.zip`
+- Release ZIP 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201501.zip`
+- 解包后 IPA：`NetPulse-source-tree-9e63976f190d.ipa`
+- 解包 IPA 大小：**366213 bytes**；SHA-256：`ab77fa7b52ba948c7c8826422d4a9b8880dd051744d5c14ce65ec8ab8820418e`
+- Release IPA 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201501.ipa`
 
 ## 失败/不可用记录
 
