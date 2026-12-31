@@ -14,9 +14,9 @@
   "external_urls": 0,
   "attachments_downloaded": 0,
   "attachment_failures": 0,
-  "generated_at": "2026-12-31T20:08:13.933024+00:00",
+  "generated_at": "2026-12-31T20:08:17.219359+00:00",
   "release_tag": "mirror-archive-20261231-200712",
   "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/mirror-archive-20261231-200712",
   "failures": 6,
-  "final_target_sha": null
+  "final_target_sha": "f608059f729c10c58100a363a82c034e6005fb44"
 }
