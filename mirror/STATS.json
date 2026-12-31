@@ -20,9 +20,9 @@
   "failures": 6,
   "final_target_sha": "f608059f729c10c58100a363a82c034e6005fb44",
   "supplement": {
-    "generated_at": "2026-12-31T20:15:12.477268+00:00",
-    "release_tag": "supplement-actions-20261231-201501",
-    "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201501",
+    "generated_at": "2026-12-31T20:17:01.390018+00:00",
+    "release_tag": "supplement-actions-20261231-201650",
+    "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201650",
     "workflow_runs": 6,
     "jobs": 6,
     "job_logs": 6,
@@ -45,7 +45,7 @@
           }
         ]
       },
-      "release_asset": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201501.zip",
+      "release_asset": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.zip",
       "copy_action": "cached",
       "extracted": {
         "source_member": "NetPulse-unsigned.ipa",
@@ -54,7 +54,7 @@
         "path": "/home/user/netpulse-mirror-20261231-200712/work/mirror/attachments/extracted-ipa/source-tree/NetPulse-source-tree-9e63976f190d.ipa",
         "relative_path": "attachments/extracted-ipa/source-tree/NetPulse-source-tree-9e63976f190d.ipa"
       },
-      "release_ipa_asset": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201501.ipa"
+      "release_ipa_asset": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.ipa"
     },
     "failures": 0
   }

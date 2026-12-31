@@ -1,10 +1,10 @@
 # NetPulse Actions 附件、日志与任务补全报告
 
-- 生成时间：2026-12-31 20:15:18 UTC
+- 生成时间：2026-12-31 20:17:01 UTC
 - 上游：https://github.com/ErelicSeven/netpulse
 - 镜像：https://github.com/Xihuan520/netpulse
-- 补全 Release：https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201501
-- 归档提交：`65e68505aad1ec774c77ca7e8540a852926110f7`
+- 补全 Release：https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201650
+- 归档提交：`待提交`
 
 ## 结论
 
@@ -29,10 +29,10 @@
 - 大小：**362886 bytes**
 - SHA-256：`9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1`
 - ZIP 校验：通过，条目数：1
-- Release ZIP 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201501.zip`
+- Release ZIP 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.zip`
 - 解包后 IPA：`NetPulse-source-tree-9e63976f190d.ipa`
 - 解包 IPA 大小：**366213 bytes**；SHA-256：`ab77fa7b52ba948c7c8826422d4a9b8880dd051744d5c14ce65ec8ab8820418e`
-- Release IPA 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201501.ipa`
+- Release IPA 附件名：`NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.ipa`
 
 ## 失败/不可用记录
 
@@ -43,9 +43,11 @@
 ```bash
 python3 mirror/scripts/netpulse_actions_supplement.py \
   --run-dir /home/user/netpulse-mirror-20261231-200712 --up ErelicSeven/netpulse --target Xihuan520/netpulse
-sha256sum -c SHA256SUMS.txt
+cd <release-archive-directory> && sha256sum -c SHA256SUMS.txt
 git bundle verify netpulse-all-refs-*.bundle
 ```
+
+Release 中的 IPA/ZIP 附件位于归档目录的 `release-assets/` 子目录；校验清单使用相对路径，必须在归档根目录执行。
 
 ## 许可证说明
 

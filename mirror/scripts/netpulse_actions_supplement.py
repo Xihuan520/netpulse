@@ -541,9 +541,12 @@ class Supplement:
             "```bash",
             f"python3 mirror/scripts/{self.script_dst.name} \\",
             f"  --run-dir {self.run_dir} --up {self.up} --target {self.target}",
-            "sha256sum -c SHA256SUMS.txt",
+            "cd <release-archive-directory> && sha256sum -c SHA256SUMS.txt",
             "git bundle verify netpulse-all-refs-*.bundle",
             "```", "",
+            "Release 中的 IPA/ZIP 附件位于归档目录的 `release-assets/` 子目录；"
+            "校验清单使用相对路径，必须在归档根目录执行。",
+            "",
             "## 许可证说明", "",
             "上游仓库未检测到 `LICENSE` 文件；源码、二进制和历史的版权仍归原作者所有。"
             "本归档仅用于完整备份、来源核验和离线恢复，不构成新增授权或二次分发许可。",
@@ -553,7 +556,7 @@ class Supplement:
         (self.work / "SUPPLEMENT.md").write_text(text, encoding="utf-8")
         (self.meta / "SUPPLEMENT.md").write_text(text, encoding="utf-8")
 
-        marker = "<!-- netpulse-supplement-v1 -->"
+        marker = f"<!-- netpulse-supplement-{self.stamp} -->"
         mirror_path = self.work / "MIRROR.md"
         old = mirror_path.read_text(encoding="utf-8") if mirror_path.exists() else ""
         if marker not in old:
@@ -675,7 +678,10 @@ class Supplement:
             if rp not in seen and f.is_file() and f.stat().st_size > 0:
                 seen.add(rp)
                 unique.append(f)
-        checksums = {f.name: sha256_file(f) for f in unique}
+        checksums = {
+            str(f.relative_to(self.archive_dir)): sha256_file(f)
+            for f in unique
+        }
         save_json(self.archive_dir / "SHA256SUMS.json", checksums)
         (self.archive_dir / "SHA256SUMS.txt").write_text(
             "\n".join(f"{h}  {n}" for n, h in sorted(checksums.items())) + "\n",
@@ -805,7 +811,10 @@ class Supplement:
         verify_asset = self.archive_dir / "VERIFY-SUPPLEMENT.json"
         shutil.copy2(self.report_dir / "VERIFY-SUPPLEMENT.json", verify_asset)
         final_files = files + [self.archive_dir / "SHA256SUMS.txt", verify_asset]
-        final_sums = {f.name: sha256_file(f) for f in final_files if f.exists()}
+        final_sums = {
+            str(f.relative_to(self.archive_dir)): sha256_file(f)
+            for f in final_files if f.exists()
+        }
         (self.archive_dir / "SHA256SUMS-FINAL.txt").write_text(
             "\n".join(f"{h}  {n}" for n, h in sorted(final_sums.items())) + "\n",
             encoding="utf-8",
