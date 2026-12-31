@@ -18,5 +18,36 @@
   "release_tag": "mirror-archive-20261231-200712",
   "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/mirror-archive-20261231-200712",
   "failures": 6,
-  "final_target_sha": "f608059f729c10c58100a363a82c034e6005fb44"
+  "final_target_sha": "f608059f729c10c58100a363a82c034e6005fb44",
+  "supplement": {
+    "generated_at": "2026-12-31T20:12:53.638355+00:00",
+    "release_tag": "supplement-actions-20261231-201216",
+    "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201216",
+    "workflow_runs": 6,
+    "jobs": 6,
+    "job_logs": 6,
+    "actions_artifacts": 3,
+    "artifact_failures": 0,
+    "tracked_binary": {
+      "path": "dist/NetPulse-unsigned.ipa.zip",
+      "size": 362886,
+      "sha256": "9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1",
+      "zip": {
+        "valid_zip": true,
+        "testzip_first_bad_file": null,
+        "entry_count": 1,
+        "entries": [
+          {
+            "name": "NetPulse-unsigned.ipa",
+            "size": 366213,
+            "compressed_size": 362730,
+            "crc": "4a7ae836"
+          }
+        ]
+      },
+      "release_asset": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201216.zip",
+      "copy_action": "cached"
+    },
+    "failures": 0
+  }
 }

@@ -61,3 +61,13 @@ git bundle verify <bundle-file>
 ## 最终镜像提交
 
 `f608059f729c10c58100a363a82c034e6005fb44`
+
+<!-- netpulse-supplement-v1 -->
+## 第二阶段补全：Actions 制品、日志与任务
+
+- 补全报告：[`SUPPLEMENT.md`](./SUPPLEMENT.md)
+- 补全 Release：https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201145
+- Workflow 任务日志：`mirror/actions/logs/`
+- Actions 原始制品：`mirror/attachments/github-actions/`
+- 源码内 IPA ZIP：`mirror/attachments/source-tree/`
+- 本阶段失败数：**9**。

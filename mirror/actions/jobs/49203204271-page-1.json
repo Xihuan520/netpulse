@@ -1,0 +1,113 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 151365326639,
+      "run_id": 49203204271,
+      "workflow_name": "Build IPA",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/runs/49203204271",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWSdR5c8AAAAjPhOXLw",
+      "head_sha": "f6fb17438d59b179f2fbd3719757ff1d4f91db21",
+      "url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/jobs/151365326639",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49203204271/job/151365326639",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-14T03:08:22Z",
+      "started_at": "2026-12-14T03:08:25Z",
+      "completed_at": "2026-12-14T03:08:55Z",
+      "name": "build",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-14T03:08:25Z",
+          "completed_at": "2026-12-14T03:08:26Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-14T03:08:26Z",
+          "completed_at": "2026-12-14T03:08:27Z"
+        },
+        {
+          "name": "Select newest Xcode",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-14T03:08:27Z",
+          "completed_at": "2026-12-14T03:08:29Z"
+        },
+        {
+          "name": "Install XcodeGen",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-14T03:08:29Z",
+          "completed_at": "2026-12-14T03:08:33Z"
+        },
+        {
+          "name": "Generate project",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-14T03:08:33Z",
+          "completed_at": "2026-12-14T03:08:33Z"
+        },
+        {
+          "name": "Build unsigned app",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-14T03:08:33Z",
+          "completed_at": "2026-12-14T03:08:52Z"
+        },
+        {
+          "name": "Package IPA",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-14T03:08:52Z",
+          "completed_at": "2026-12-14T03:08:52Z"
+        },
+        {
+          "name": "Upload IPA",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-14T03:08:52Z",
+          "completed_at": "2026-12-14T03:08:52Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-14T03:08:52Z",
+          "completed_at": "2026-12-14T03:08:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-14T03:08:53Z",
+          "completed_at": "2026-12-14T03:08:53Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ErelicSeven/netpulse/check-runs/151365326639",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000000002,
+      "runner_name": "GitHub Actions 1000000002",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-31T20:12:53.601505+00:00",
+  "upstream": "ErelicSeven/netpulse",
+  "workflow_runs": 6,
+  "jobs": 6,
+  "job_logs": 6,
+  "artifacts_listed": 3,
+  "artifacts_downloaded": 3,
+  "downloads": [
+    {
+      "run_id": 49210631159,
+      "head_sha": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7",
+      "run_conclusion": "success",
+      "artifact": {
+        "id": 16716284200,
+        "name": "NetPulse-unsigned.ipa",
+        "size_in_bytes": 393761,
+        "created_at": "2026-12-14T04:13:40Z",
+        "expired": false,
+        "download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16716284200/zip"
+      },
+      "local_path": "mirror/attachments/github-actions/49210631159-16716284200-NetPulse-unsigned.ipa.zip",
+      "status": "downloaded",
+      "size": 393761,
+      "sha256": "06132f521528981b3f8abf161df3b406b27313562577f1070630fcb173684319",
+      "zip": {
+        "valid_zip": true,
+        "testzip_first_bad_file": null,
+        "entry_count": 1,
+        "entries": [
+          {
+            "name": "NetPulse-unsigned.ipa",
+            "size": 397069,
+            "compressed_size": 393605,
+            "crc": "3f417dab"
+          }
+        ]
+      }
+    },
+    {
+      "run_id": 49206774271,
+      "head_sha": "d1c93426026421de4c7fb68a13746adde16629cc",
+      "run_conclusion": "success",
+      "artifact": {
+        "id": 16714966539,
+        "name": "NetPulse-unsigned.ipa",
+        "size_in_bytes": 362886,
+        "created_at": "2026-12-14T03:39:45Z",
+        "expired": false,
+        "download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16714966539/zip"
+      },
+      "local_path": "mirror/attachments/github-actions/49206774271-16714966539-NetPulse-unsigned.ipa.zip",
+      "status": "downloaded",
+      "size": 362886,
+      "sha256": "9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1",
+      "zip": {
+        "valid_zip": true,
+        "testzip_first_bad_file": null,
+        "entry_count": 1,
+        "entries": [
+          {
+            "name": "NetPulse-unsigned.ipa",
+            "size": 366213,
+            "compressed_size": 362730,
+            "crc": "4a7ae836"
+          }
+        ]
+      }
+    },
+    {
+      "run_id": 49204073031,
+      "head_sha": "9a6dbab87199c9f1062aff64eb45b471583d36a8",
+      "run_conclusion": "success",
+      "artifact": {
+        "id": 16712988813,
+        "name": "NetPulse-unsigned.ipa",
+        "size_in_bytes": 327679,
+        "created_at": "2026-12-14T03:16:27Z",
+        "expired": false,
+        "download_url": "https://api.github.com/repos/ErelicSeven/netpulse/actions/artifacts/16712988813/zip"
+      },
+      "local_path": "mirror/attachments/github-actions/49204073031-16712988813-NetPulse-unsigned.ipa.zip",
+      "status": "downloaded",
+      "size": 327679,
+      "sha256": "278ecc967365557d6e489d7b9c4c38b4fdcbc9e1368adc56039d6a21df79df5a",
+      "zip": {
+        "valid_zip": true,
+        "testzip_first_bad_file": null,
+        "entry_count": 1,
+        "entries": [
+          {
+            "name": "NetPulse-unsigned.ipa",
+            "size": 331091,
+            "compressed_size": 327523,
+            "crc": "1d3705ed"
+          }
+        ]
+      }
+    }
+  ],
+  "failures": []
+}

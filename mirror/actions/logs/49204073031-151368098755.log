@@ -1,0 +1,639 @@
+﻿2026-12-14T03:15:41.4319090Z Current runner version: '2.338.2'
+2026-12-14T03:15:41.4335290Z ##[group]Runner Image Provisioner
+2026-12-14T03:15:41.4335850Z Hosted Compute Agent
+2026-12-14T03:15:41.4336240Z Version: 20261111.635
+2026-12-14T03:15:41.4337110Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-14T03:15:41.4337730Z Build Date: 2026-11-11T01:49:01Z
+2026-12-14T03:15:41.4338170Z Worker ID: {116c12e6-2c22-4f57-941d-8be959b3019b}
+2026-12-14T03:15:41.4338610Z Region: westus
+2026-12-14T03:15:41.4338950Z Cloud: MacCloud
+2026-12-14T03:15:41.4339300Z ##[endgroup]
+2026-12-14T03:15:41.4340540Z ##[group]Operating System
+2026-12-14T03:15:41.4340920Z macOS
+2026-12-14T03:15:41.4341240Z 26.7.3
+2026-12-14T03:15:41.4341550Z 25G342
+2026-12-14T03:15:41.4341870Z ##[endgroup]
+2026-12-14T03:15:41.4342210Z ##[group]Runner Image
+2026-12-14T03:15:41.4342580Z Image: macos-26-arm64
+2026-12-14T03:15:41.4342950Z Version: 20261207.0551.1
+2026-12-14T03:15:41.4343880Z Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261207.0551/images/macos/macos-26-arm64-Readme.md
+2026-12-14T03:15:41.4344930Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261207.0551
+2026-12-14T03:15:41.4345590Z ##[endgroup]
+2026-12-14T03:15:41.4346410Z ##[group]GITHUB_TOKEN Permissions
+2026-12-14T03:15:41.4347900Z Contents: read
+2026-12-14T03:15:41.4348280Z Metadata: read
+2026-12-14T03:15:41.4348620Z Packages: read
+2026-12-14T03:15:41.4348970Z ##[endgroup]
+2026-12-14T03:15:41.4350490Z Secret source: Actions
+2026-12-14T03:15:41.4351030Z Cache mode: write
+2026-12-14T03:15:41.4351470Z Prepare workflow directory
+2026-12-14T03:15:41.4616790Z Prepare all required actions
+2026-12-14T03:15:41.4669150Z Getting action download info
+2026-12-14T03:15:42.0158090Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-14T03:15:42.3476460Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-14T03:15:42.6564160Z Complete job name: build
+2026-12-14T03:15:42.7679940Z ##[group]Run actions/checkout@v4
+2026-12-14T03:15:42.7680760Z with:
+2026-12-14T03:15:42.7681110Z   repository: ErelicSeven/netpulse
+2026-12-14T03:15:42.7684680Z   token: ***
+2026-12-14T03:15:42.7685080Z   ssh-strict: true
+2026-12-14T03:15:42.7685430Z   ssh-user: git
+2026-12-14T03:15:42.7685860Z   persist-credentials: true
+2026-12-14T03:15:42.7686270Z   clean: true
+2026-12-14T03:15:42.7686610Z   sparse-checkout-cone-mode: true
+2026-12-14T03:15:42.7687080Z   fetch-depth: 1
+2026-12-14T03:15:42.7687410Z   fetch-tags: false
+2026-12-14T03:15:42.7687750Z   show-progress: true
+2026-12-14T03:15:42.7688100Z   lfs: false
+2026-12-14T03:15:42.7688420Z   submodules: false
+2026-12-14T03:15:42.7688760Z   set-safe-directory: true
+2026-12-14T03:15:42.7689150Z   allow-unsafe-pr-checkout: false
+2026-12-14T03:15:42.7690040Z ##[endgroup]
+2026-12-14T03:15:43.3153060Z Syncing repository: ErelicSeven/netpulse
+2026-12-14T03:15:43.3154780Z ##[group]Getting Git version info
+2026-12-14T03:15:43.3155930Z Working directory is '/Users/runner/work/netpulse/netpulse'
+2026-12-14T03:15:43.3156970Z [command]/opt/homebrew/bin/git version
+2026-12-14T03:15:43.3516470Z git version 2.56.1
+2026-12-14T03:15:43.3548730Z ##[endgroup]
+2026-12-14T03:15:43.3579290Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/ef0d13ce-7088-47e8-b057-55ee2a26dbb1/.gitconfig'
+2026-12-14T03:15:43.3582770Z Temporarily overriding HOME='/Users/runner/work/_temp/ef0d13ce-7088-47e8-b057-55ee2a26dbb1' before making global git config changes
+2026-12-14T03:15:43.3584600Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-14T03:15:43.3586270Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/netpulse/netpulse
+2026-12-14T03:15:43.3909810Z Deleting the contents of '/Users/runner/work/netpulse/netpulse'
+2026-12-14T03:15:43.3923070Z ##[group]Initializing the repository
+2026-12-14T03:15:43.3930720Z [command]/opt/homebrew/bin/git init /Users/runner/work/netpulse/netpulse
+2026-12-14T03:15:43.4774860Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-14T03:15:43.4777000Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-14T03:15:43.4778040Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-14T03:15:43.4778680Z hint: call:
+2026-12-14T03:15:43.4779040Z hint:
+2026-12-14T03:15:43.4779530Z hint: 	git config --global init.defaultBranch <name>
+2026-12-14T03:15:43.4780250Z hint:
+2026-12-14T03:15:43.4780820Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-14T03:15:43.4782000Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-14T03:15:43.4784720Z hint:
+2026-12-14T03:15:43.4785210Z hint: 	git branch -m <name>
+2026-12-14T03:15:43.4785970Z hint:
+2026-12-14T03:15:43.4786690Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-14T03:15:43.4791610Z Initialized empty Git repository in /Users/runner/work/netpulse/netpulse/.git/
+2026-12-14T03:15:43.4814080Z [command]/opt/homebrew/bin/git remote add origin https://github.com/ErelicSeven/netpulse
+2026-12-14T03:15:43.4935410Z ##[endgroup]
+2026-12-14T03:15:43.4936220Z ##[group]Disabling automatic garbage collection
+2026-12-14T03:15:43.4942920Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+2026-12-14T03:15:43.5043920Z ##[endgroup]
+2026-12-14T03:15:43.5048570Z ##[group]Setting up auth
+2026-12-14T03:15:43.5051330Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-14T03:15:43.5149840Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-14T03:15:43.6843500Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-14T03:15:43.6950330Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-14T03:15:43.8693240Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-14T03:15:43.8699490Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-14T03:15:44.0133960Z [command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-14T03:15:44.0252510Z ##[endgroup]
+2026-12-14T03:15:44.0255260Z ##[group]Fetching the repository
+2026-12-14T03:15:44.0259330Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9a6dbab87199c9f1062aff64eb45b471583d36a8:refs/remotes/origin/main
+2026-12-14T03:15:44.5062990Z From https://github.com/ErelicSeven/netpulse
+2026-12-14T03:15:44.5064800Z  * [new ref]         9a6dbab87199c9f1062aff64eb45b471583d36a8 -> origin/main
+2026-12-14T03:15:44.5069060Z ##[endgroup]
+2026-12-14T03:15:44.5069930Z ##[group]Determining the checkout info
+2026-12-14T03:15:44.5072470Z ##[endgroup]
+2026-12-14T03:15:44.5082450Z [command]/opt/homebrew/bin/git sparse-checkout disable
+2026-12-14T03:15:44.5173650Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-14T03:15:44.5293590Z ##[group]Checking out the ref
+2026-12-14T03:15:44.5296130Z [command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-14T03:15:44.5573530Z Switched to a new branch 'main'
+2026-12-14T03:15:44.5592880Z branch 'main' set up to track 'origin/main'.
+2026-12-14T03:15:44.5642400Z ##[endgroup]
+2026-12-14T03:15:44.5773300Z [command]/opt/homebrew/bin/git log -1 --format=%H
+2026-12-14T03:15:44.5904420Z 9a6dbab87199c9f1062aff64eb45b471583d36a8
+2026-12-14T03:15:44.6212270Z ##[group]Run ls /Applications | grep -i xcode || true
+2026-12-14T03:15:44.6214090Z [36;1mls /Applications | grep -i xcode || true[0m
+2026-12-14T03:15:44.6215580Z [36;1mXCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -1)[0m
+2026-12-14T03:15:44.6217010Z [36;1mif [ -n "$XCODE" ]; then[0m
+2026-12-14T03:15:44.6217920Z [36;1m  sudo xcode-select -s "$XCODE"[0m
+2026-12-14T03:15:44.6218830Z [36;1mfi[0m
+2026-12-14T03:15:44.6219540Z [36;1mxcodebuild -version[0m
+2026-12-14T03:15:44.6220530Z [36;1mxcodebuild -showsdks | grep -i iphoneos || true[0m
+2026-12-14T03:15:44.6335550Z shell: /bin/bash -e {0}
+2026-12-14T03:15:44.6337450Z ##[endgroup]
+2026-12-14T03:15:44.6822540Z Xcode_26.0.1.app
+2026-12-14T03:15:44.6823810Z Xcode_26.0.app
+2026-12-14T03:15:44.6824730Z Xcode_26.1.1.app
+2026-12-14T03:15:44.6825510Z Xcode_26.1.app
+2026-12-14T03:15:44.6826280Z Xcode_26.2.0.app
+2026-12-14T03:15:44.6828430Z Xcode_26.2.app
+2026-12-14T03:15:44.6829190Z Xcode_26.3.0.app
+2026-12-14T03:15:44.6830130Z Xcode_26.3.app
+2026-12-14T03:15:44.6830980Z Xcode_26.4.1.app
+2026-12-14T03:15:44.6831820Z Xcode_26.4.app
+2026-12-14T03:15:44.6832490Z Xcode_26.5.0.app
+2026-12-14T03:15:44.6833150Z Xcode_26.5.app
+2026-12-14T03:15:44.6833810Z Xcode_26.6.0.app
+2026-12-14T03:15:44.6834460Z Xcode_26.6.app
+2026-12-14T03:15:44.6835140Z Xcode.app
+2026-12-14T03:15:45.6935430Z Xcode 26.6
+2026-12-14T03:15:45.6946030Z Build version 17F113
+2026-12-14T03:15:46.4910450Z 	iOS 26.5                      	-sdk iphoneos26.5
+2026-12-14T03:15:46.5052970Z ##[group]Run brew install xcodegen
+2026-12-14T03:15:46.5053810Z [36;1mbrew install xcodegen[0m
+2026-12-14T03:15:46.5115760Z shell: /bin/bash -e {0}
+2026-12-14T03:15:46.5116100Z ##[endgroup]
+2026-12-14T03:15:50.6342850Z [32m==>[0m [1mDownloading bottle manifests[0m
+2026-12-14T03:15:50.6440160Z ✔︎ Bottle Manifest xcodegen (2.49.0)
+2026-12-14T03:15:50.7667110Z [32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+2026-12-14T03:15:53.1480130Z ✔︎ Bottle xcodegen (2.49.0)
+2026-12-14T03:15:53.1524710Z [34m==>[0m [1mPouring xcodegen--2.49.0.arm64_tahoe.bottle.tar.gz[0m
+2026-12-14T03:15:54.1200150Z 🍺  /opt/homebrew/Cellar/xcodegen/2.49.0: 38 files, 10MB
+2026-12-14T03:15:54.1411630Z ##[group]Run xcodegen generate
+2026-12-14T03:15:54.1412020Z [36;1mxcodegen generate[0m
+2026-12-14T03:15:54.1449520Z shell: /bin/bash -e {0}
+2026-12-14T03:15:54.1449880Z ##[endgroup]
+2026-12-14T03:15:54.2388140Z ⚙️  Generating plists...
+2026-12-14T03:15:54.2391650Z ⚙️  Generating project...
+2026-12-14T03:15:54.2561920Z ⚙️  Writing project...
+2026-12-14T03:15:54.2688180Z Created project at /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:15:54.2759410Z ##[group]Run xcodebuild \
+2026-12-14T03:15:54.2759740Z [36;1mxcodebuild \[0m
+2026-12-14T03:15:54.2760070Z [36;1m  -project NetPulse.xcodeproj \[0m
+2026-12-14T03:15:54.2760370Z [36;1m  -scheme NetPulse \[0m
+2026-12-14T03:15:54.2760710Z [36;1m  -configuration Release \[0m
+2026-12-14T03:15:54.2760970Z [36;1m  -sdk iphoneos \[0m
+2026-12-14T03:15:54.2761280Z [36;1m  -derivedDataPath build \[0m
+2026-12-14T03:15:54.2761600Z [36;1m  CODE_SIGN_IDENTITY="" \[0m
+2026-12-14T03:15:54.2761950Z [36;1m  CODE_SIGNING_REQUIRED=NO \[0m
+2026-12-14T03:15:54.2762300Z [36;1m  CODE_SIGNING_ALLOWED=NO \[0m
+2026-12-14T03:15:54.2762540Z [36;1m  build[0m
+2026-12-14T03:15:54.2814310Z shell: /bin/bash -e {0}
+2026-12-14T03:15:54.2814690Z ##[endgroup]
+2026-12-14T03:15:56.5078410Z Command line invocation:
+2026-12-14T03:15:56.5131280Z     /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project NetPulse.xcodeproj -scheme NetPulse -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGN_IDENTITY= CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO build
+2026-12-14T03:15:56.5168110Z 
+2026-12-14T03:15:56.5170180Z Build settings from command line:
+2026-12-14T03:15:56.5171190Z     CODE_SIGN_IDENTITY = 
+2026-12-14T03:15:56.5172170Z     CODE_SIGNING_ALLOWED = NO
+2026-12-14T03:15:56.5173170Z     CODE_SIGNING_REQUIRED = NO
+2026-12-14T03:15:56.5174060Z     SDKROOT = iphoneos26.5
+2026-12-14T03:15:56.6567460Z 
+2026-12-14T03:16:03.6672020Z 2026-12-14 03:16:03.666 xcodebuild[1452:7740] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-14T03:16:03.7145550Z --- xcodebuild: WARNING: Using the first of multiple matching destinations:
+2026-12-14T03:16:03.7148220Z { platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+2026-12-14T03:16:03.7150290Z { platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:1d37ad5a9d2c1fe5b4dfe6a08ce47ea2e05202df, name:My Mac }
+2026-12-14T03:16:03.7152790Z { platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+2026-12-14T03:16:03.7155220Z { platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:E0CAEFA8-5C2A-4E7A-867B-128B9A7691B7, OS:26.2, name:Apple Vision Pro }
+2026-12-14T03:16:03.7158190Z { platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:D0F05C4A-FFF2-4733-BAB7-96902FF01EE9, OS:26.4.1, name:Apple Vision Pro }
+2026-12-14T03:16:03.7160300Z { platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:6E643C63-B5C5-4F64-8EE5-C59E10B63E1B, OS:26.5, name:Apple Vision Pro }
+2026-12-14T03:16:03.7161120Z { platform:iOS Simulator, arch:arm64, id:F57BA9A0-8FF6-48B4-93FC-F51161B3585E, OS:26.2, name:iPad (A16) }
+2026-12-14T03:16:03.7162000Z { platform:iOS Simulator, arch:x86_64, id:F57BA9A0-8FF6-48B4-93FC-F51161B3585E, OS:26.2, name:iPad (A16) }
+2026-12-14T03:16:03.7162760Z { platform:iOS Simulator, arch:arm64, id:2CCE2210-607B-49E1-ABE7-F521E41BFC73, OS:26.4.1, name:iPad (A16) }
+2026-12-14T03:16:03.7163450Z { platform:iOS Simulator, arch:x86_64, id:2CCE2210-607B-49E1-ABE7-F521E41BFC73, OS:26.4.1, name:iPad (A16) }
+2026-12-14T03:16:03.7164140Z { platform:iOS Simulator, arch:arm64, id:E2C08F44-2D5D-4A9A-B5F7-3DAF6957D896, OS:26.5, name:iPad (A16) }
+2026-12-14T03:16:03.7164780Z { platform:iOS Simulator, arch:x86_64, id:E2C08F44-2D5D-4A9A-B5F7-3DAF6957D896, OS:26.5, name:iPad (A16) }
+2026-12-14T03:16:03.7165810Z { platform:iOS Simulator, arch:arm64, id:ECAE9837-7CB2-4B78-AF2A-416867EF4293, OS:26.2, name:iPad Air 11-inch (M3) }
+2026-12-14T03:16:03.7405320Z { platform:iOS Simulator, arch:x86_64, id:ECAE9837-7CB2-4B78-AF2A-416867EF4293, OS:26.2, name:iPad Air 11-inch (M3) }
+2026-12-14T03:16:03.7405990Z { platform:iOS Simulator, arch:arm64, id:09BD1E35-B0C4-4BEB-A483-7266482EA286, OS:26.4.1, name:iPad Air 11-inch (M4) }
+2026-12-14T03:16:03.7407600Z { platform:iOS Simulator, arch:x86_64, id:09BD1E35-B0C4-4BEB-A483-7266482EA286, OS:26.4.1, name:iPad Air 11-inch (M4) }
+2026-12-14T03:16:03.7408270Z { platform:iOS Simulator, arch:arm64, id:B83D03E8-F33D-4BDB-B527-D18A922AE4CA, OS:26.5, name:iPad Air 11-inch (M4) }
+2026-12-14T03:16:03.7409090Z { platform:iOS Simulator, arch:x86_64, id:B83D03E8-F33D-4BDB-B527-D18A922AE4CA, OS:26.5, name:iPad Air 11-inch (M4) }
+2026-12-14T03:16:03.7409790Z { platform:iOS Simulator, arch:arm64, id:E7B889AA-1828-44DE-BBD7-F93B00843245, OS:26.2, name:iPad Air 13-inch (M3) }
+2026-12-14T03:16:03.7410410Z { platform:iOS Simulator, arch:x86_64, id:E7B889AA-1828-44DE-BBD7-F93B00843245, OS:26.2, name:iPad Air 13-inch (M3) }
+2026-12-14T03:16:03.7411180Z { platform:iOS Simulator, arch:arm64, id:255C9DA3-B8FC-48CD-A552-60732C39E8E5, OS:26.4.1, name:iPad Air 13-inch (M4) }
+2026-12-14T03:16:03.7411870Z { platform:iOS Simulator, arch:x86_64, id:255C9DA3-B8FC-48CD-A552-60732C39E8E5, OS:26.4.1, name:iPad Air 13-inch (M4) }
+2026-12-14T03:16:03.7412600Z { platform:iOS Simulator, arch:arm64, id:8E89B90D-0D5F-443E-B898-DD7BEE1CC4D8, OS:26.5, name:iPad Air 13-inch (M4) }
+2026-12-14T03:16:03.7413200Z { platform:iOS Simulator, arch:x86_64, id:8E89B90D-0D5F-443E-B898-DD7BEE1CC4D8, OS:26.5, name:iPad Air 13-inch (M4) }
+2026-12-14T03:16:03.7414830Z { platform:iOS Simulator, arch:arm64, id:21AF8653-4EC0-4629-8A4E-F573B09885B7, OS:26.2, name:iPad Pro 11-inch (M5) }
+2026-12-14T03:16:03.7415530Z { platform:iOS Simulator, arch:x86_64, id:21AF8653-4EC0-4629-8A4E-F573B09885B7, OS:26.2, name:iPad Pro 11-inch (M5) }
+2026-12-14T03:16:03.7421880Z { platform:iOS Simulator, arch:arm64, id:EF035F48-FCE8-44FD-B01D-929268EC62EE, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+2026-12-14T03:16:03.7422560Z { platform:iOS Simulator, arch:x86_64, id:EF035F48-FCE8-44FD-B01D-929268EC62EE, OS:26.4.1, name:iPad Pro 11-inch (M5) }
+2026-12-14T03:16:03.7424050Z { platform:iOS Simulator, arch:arm64, id:14D9462D-DC12-4135-8D00-0B33D2C4D804, OS:26.5, name:iPad Pro 11-inch (M5) }
+2026-12-14T03:16:03.7426130Z { platform:iOS Simulator, arch:x86_64, id:14D9462D-DC12-4135-8D00-0B33D2C4D804, OS:26.5, name:iPad Pro 11-inch (M5) }
+2026-12-14T03:16:03.7427890Z { platform:iOS Simulator, arch:arm64, id:6F1562FE-DE61-43B7-99BF-8F3D17BDC84E, OS:26.2, name:iPad Pro 13-inch (M5) }
+2026-12-14T03:16:03.7429590Z { platform:iOS Simulator, arch:x86_64, id:6F1562FE-DE61-43B7-99BF-8F3D17BDC84E, OS:26.2, name:iPad Pro 13-inch (M5) }
+2026-12-14T03:16:03.7431680Z { platform:iOS Simulator, arch:arm64, id:2D40465C-228B-490D-B971-4BCE1530B378, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+2026-12-14T03:16:03.7433490Z { platform:iOS Simulator, arch:x86_64, id:2D40465C-228B-490D-B971-4BCE1530B378, OS:26.4.1, name:iPad Pro 13-inch (M5) }
+2026-12-14T03:16:03.7435350Z { platform:iOS Simulator, arch:arm64, id:766C11E0-B3A0-4752-A89C-13EB6F38825C, OS:26.5, name:iPad Pro 13-inch (M5) }
+2026-12-14T03:16:03.7437560Z { platform:iOS Simulator, arch:x86_64, id:766C11E0-B3A0-4752-A89C-13EB6F38825C, OS:26.5, name:iPad Pro 13-inch (M5) }
+2026-12-14T03:16:03.7439730Z { platform:iOS Simulator, arch:arm64, id:0E4257D5-23D5-4501-8C63-1F6B2AE06460, OS:26.2, name:iPad mini (A17 Pro) }
+2026-12-14T03:16:03.7442700Z { platform:iOS Simulator, arch:x86_64, id:0E4257D5-23D5-4501-8C63-1F6B2AE06460, OS:26.2, name:iPad mini (A17 Pro) }
+2026-12-14T03:16:03.7444520Z { platform:iOS Simulator, arch:arm64, id:F6111147-5DC4-4394-A328-E58516C620B9, OS:26.4.1, name:iPad mini (A17 Pro) }
+2026-12-14T03:16:03.7446360Z { platform:iOS Simulator, arch:x86_64, id:F6111147-5DC4-4394-A328-E58516C620B9, OS:26.4.1, name:iPad mini (A17 Pro) }
+2026-12-14T03:16:03.7448160Z { platform:iOS Simulator, arch:arm64, id:2FE929A0-E39C-4CBC-8794-B446D5FAFBAE, OS:26.5, name:iPad mini (A17 Pro) }
+2026-12-14T03:16:03.7450320Z { platform:iOS Simulator, arch:x86_64, id:2FE929A0-E39C-4CBC-8794-B446D5FAFBAE, OS:26.5, name:iPad mini (A17 Pro) }
+2026-12-14T03:16:03.7451090Z { platform:iOS Simulator, arch:arm64, id:F44E0745-27DF-4470-AF55-AD2ACEDB136E, OS:26.2, name:iPhone 16e }
+2026-12-14T03:16:03.7452250Z { platform:iOS Simulator, arch:x86_64, id:F44E0745-27DF-4470-AF55-AD2ACEDB136E, OS:26.2, name:iPhone 16e }
+2026-12-14T03:16:03.7452940Z { platform:iOS Simulator, arch:arm64, id:363C65B2-A30C-46C7-ABF7-ED35C51822BA, OS:26.2, name:iPhone 17 }
+2026-12-14T03:16:03.7453570Z { platform:iOS Simulator, arch:x86_64, id:363C65B2-A30C-46C7-ABF7-ED35C51822BA, OS:26.2, name:iPhone 17 }
+2026-12-14T03:16:03.7454360Z { platform:iOS Simulator, arch:arm64, id:47240278-CA3B-4929-AE9D-D7A759437D64, OS:26.4.1, name:iPhone 17 }
+2026-12-14T03:16:03.7455060Z { platform:iOS Simulator, arch:x86_64, id:47240278-CA3B-4929-AE9D-D7A759437D64, OS:26.4.1, name:iPhone 17 }
+2026-12-14T03:16:03.7455780Z { platform:iOS Simulator, arch:arm64, id:7A654C94-4A1D-4F23-8C91-662448C37039, OS:26.5, name:iPhone 17 }
+2026-12-14T03:16:03.7456330Z { platform:iOS Simulator, arch:x86_64, id:7A654C94-4A1D-4F23-8C91-662448C37039, OS:26.5, name:iPhone 17 }
+2026-12-14T03:16:03.7456880Z { platform:iOS Simulator, arch:arm64, id:3A3833F0-9ECC-41F1-AACC-C86662581AFB, OS:26.2, name:iPhone 17 Pro }
+2026-12-14T03:16:03.7457680Z { platform:iOS Simulator, arch:x86_64, id:3A3833F0-9ECC-41F1-AACC-C86662581AFB, OS:26.2, name:iPhone 17 Pro }
+2026-12-14T03:16:03.7458560Z { platform:iOS Simulator, arch:arm64, id:A697B9C3-3CC8-4939-A437-E57AAF0BA3D6, OS:26.4.1, name:iPhone 17 Pro }
+2026-12-14T03:16:03.7459270Z { platform:iOS Simulator, arch:x86_64, id:A697B9C3-3CC8-4939-A437-E57AAF0BA3D6, OS:26.4.1, name:iPhone 17 Pro }
+2026-12-14T03:16:03.7459930Z { platform:iOS Simulator, arch:arm64, id:EDC6EEC2-B004-4673-96EA-C5EA1FF59B25, OS:26.5, name:iPhone 17 Pro }
+2026-12-14T03:16:03.7460940Z { platform:iOS Simulator, arch:x86_64, id:EDC6EEC2-B004-4673-96EA-C5EA1FF59B25, OS:26.5, name:iPhone 17 Pro }
+2026-12-14T03:16:03.7461620Z { platform:iOS Simulator, arch:arm64, id:261B5627-D05B-49B7-B58C-4721D84B9573, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-14T03:16:03.7462400Z { platform:iOS Simulator, arch:x86_64, id:261B5627-D05B-49B7-B58C-4721D84B9573, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-14T03:16:03.7463290Z { platform:iOS Simulator, arch:arm64, id:85A84BE2-9C51-4DE9-804A-96A6268A2413, OS:26.4.1, name:iPhone 17 Pro Max }
+2026-12-14T03:16:03.7463980Z { platform:iOS Simulator, arch:x86_64, id:85A84BE2-9C51-4DE9-804A-96A6268A2413, OS:26.4.1, name:iPhone 17 Pro Max }
+2026-12-14T03:16:03.7464740Z { platform:iOS Simulator, arch:arm64, id:F3A058CD-8CF0-4931-8843-878665A783D7, OS:26.5, name:iPhone 17 Pro Max }
+2026-12-14T03:16:03.7465320Z { platform:iOS Simulator, arch:x86_64, id:F3A058CD-8CF0-4931-8843-878665A783D7, OS:26.5, name:iPhone 17 Pro Max }
+2026-12-14T03:16:03.7465970Z { platform:iOS Simulator, arch:arm64, id:8EAA4A8F-2ABA-430F-A6E4-06781BB3DE75, OS:26.4.1, name:iPhone 17e }
+2026-12-14T03:16:03.7466620Z { platform:iOS Simulator, arch:x86_64, id:8EAA4A8F-2ABA-430F-A6E4-06781BB3DE75, OS:26.4.1, name:iPhone 17e }
+2026-12-14T03:16:03.7467490Z { platform:iOS Simulator, arch:arm64, id:0E283D87-5481-47A6-BFFB-F060825BDF23, OS:26.5, name:iPhone 17e }
+2026-12-14T03:16:03.7468200Z { platform:iOS Simulator, arch:x86_64, id:0E283D87-5481-47A6-BFFB-F060825BDF23, OS:26.5, name:iPhone 17e }
+2026-12-14T03:16:03.7468840Z { platform:iOS Simulator, arch:arm64, id:2A9448AD-BAE0-4F70-A052-B0D6C22D55CD, OS:26.2, name:iPhone Air }
+2026-12-14T03:16:03.7469450Z { platform:iOS Simulator, arch:x86_64, id:2A9448AD-BAE0-4F70-A052-B0D6C22D55CD, OS:26.2, name:iPhone Air }
+2026-12-14T03:16:03.7470140Z { platform:iOS Simulator, arch:arm64, id:A2DE75B1-5621-4CC1-A2B2-D857DDD379E6, OS:26.4.1, name:iPhone Air }
+2026-12-14T03:16:03.7470780Z { platform:iOS Simulator, arch:x86_64, id:A2DE75B1-5621-4CC1-A2B2-D857DDD379E6, OS:26.4.1, name:iPhone Air }
+2026-12-14T03:16:03.7473200Z { platform:iOS Simulator, arch:arm64, id:CFF9FD38-50BA-4527-BB8C-320110FAA465, OS:26.5, name:iPhone Air }
+2026-12-14T03:16:03.7474840Z { platform:iOS Simulator, arch:x86_64, id:CFF9FD38-50BA-4527-BB8C-320110FAA465, OS:26.5, name:iPhone Air }
+2026-12-14T03:16:03.7625910Z note: Using codesigning identity override: 
+2026-12-14T03:16:04.6515320Z ComputePackagePrebuildTargetDependencyGraph
+2026-12-14T03:16:04.7276970Z 
+2026-12-14T03:16:04.7293090Z Prepare packages
+2026-12-14T03:16:04.7295080Z 
+2026-12-14T03:16:04.7367610Z CreateBuildRequest
+2026-12-14T03:16:04.7368220Z 
+2026-12-14T03:16:04.7368710Z SendProjectDescription
+2026-12-14T03:16:04.7474410Z 
+2026-12-14T03:16:04.7474810Z CreateBuildOperation
+2026-12-14T03:16:04.7522270Z 
+2026-12-14T03:16:04.7554430Z ComputeTargetDependencyGraph
+2026-12-14T03:16:04.7649290Z note: Building targets in dependency order
+2026-12-14T03:16:04.7651250Z note: Target dependency graph (1 target)
+2026-12-14T03:16:04.7651740Z     Target 'NetPulse' in project 'NetPulse' (no dependencies)
+2026-12-14T03:16:04.7653670Z 
+2026-12-14T03:16:04.7657230Z GatherProvisioningInputs
+2026-12-14T03:16:04.7657790Z 
+2026-12-14T03:16:04.7714750Z CreateBuildDescription
+2026-12-14T03:16:04.8051510Z 
+2026-12-14T03:16:04.8052940Z ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+2026-12-14T03:16:06.0421990Z 
+2026-12-14T03:16:06.0423450Z ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+2026-12-14T03:16:06.0425080Z 
+2026-12-14T03:16:06.0537480Z ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+2026-12-14T03:16:06.3251410Z 
+2026-12-14T03:16:06.3467380Z Build description signature: d2edaa1f89dde85d899e85c15245791b
+2026-12-14T03:16:06.3472780Z Build description path: /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/XCBuildData/d2edaa1f89dde85d899e85c15245791b.xcbuilddata
+2026-12-14T03:16:06.4143070Z ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/netpulse/netpulse/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+2026-12-14T03:16:06.4147390Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:06.4247980Z     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/netpulse/netpulse/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+2026-12-14T03:16:08.6730060Z 
+2026-12-14T03:16:08.6732140Z CreateBuildDirectory /Users/runner/work/netpulse/netpulse/build/Build/Products
+2026-12-14T03:16:08.6733580Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6735030Z     builtin-create-build-directory /Users/runner/work/netpulse/netpulse/build/Build/Products
+2026-12-14T03:16:08.6736070Z 
+2026-12-14T03:16:08.6736900Z CreateBuildDirectory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex
+2026-12-14T03:16:08.6738140Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6739640Z     builtin-create-build-directory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex
+2026-12-14T03:16:08.6740880Z 
+2026-12-14T03:16:08.6741820Z CreateBuildDirectory /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos
+2026-12-14T03:16:08.6743560Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6745560Z     builtin-create-build-directory /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos
+2026-12-14T03:16:08.6746690Z 
+2026-12-14T03:16:08.6748660Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse-3a30fe5a27593019ba9ad4d0bc1dfac5-VFS-iphoneos/all-product-headers.yaml
+2026-12-14T03:16:08.6759440Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6761960Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse-3a30fe5a27593019ba9ad4d0bc1dfac5-VFS-iphoneos/all-product-headers.yaml
+2026-12-14T03:16:08.6762700Z 
+2026-12-14T03:16:08.6763180Z CreateBuildDirectory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+2026-12-14T03:16:08.6763900Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6764660Z     builtin-create-build-directory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+2026-12-14T03:16:08.6765150Z 
+2026-12-14T03:16:08.6765550Z CreateBuildDirectory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+2026-12-14T03:16:08.6766210Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6766930Z     builtin-create-build-directory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+2026-12-14T03:16:08.6767780Z 
+2026-12-14T03:16:08.6768190Z CreateBuildDirectory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+2026-12-14T03:16:08.6768950Z     cd /Users/runner/work/netpulse/netpulse/NetPulse.xcodeproj
+2026-12-14T03:16:08.6770290Z     builtin-create-build-directory /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+2026-12-14T03:16:08.6770810Z 
+2026-12-14T03:16:08.6771600Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_const_extract_protocols.json (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6772610Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6774810Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_const_extract_protocols.json
+2026-12-14T03:16:08.6776630Z 
+2026-12-14T03:16:08.6778520Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftFileList (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6780320Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6781380Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftFileList
+2026-12-14T03:16:08.6782040Z 
+2026-12-14T03:16:08.6782910Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftConstValuesFileList (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6783800Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6784680Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftConstValuesFileList
+2026-12-14T03:16:08.6785410Z 
+2026-12-14T03:16:08.6786080Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.LinkFileList (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6787120Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6787820Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.LinkFileList
+2026-12-14T03:16:08.6788760Z 
+2026-12-14T03:16:08.6790120Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-OutputFileMap.json (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6791230Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6792050Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-OutputFileMap.json
+2026-12-14T03:16:08.6792610Z 
+2026-12-14T03:16:08.6793140Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.hmap (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6793880Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6794550Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.hmap
+2026-12-14T03:16:08.6795110Z 
+2026-12-14T03:16:08.6795870Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyStaticMetadataFileList (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6796740Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6797490Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyStaticMetadataFileList
+2026-12-14T03:16:08.6798320Z 
+2026-12-14T03:16:08.6798960Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyMetadataFileList (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6799990Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6800770Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyMetadataFileList
+2026-12-14T03:16:08.6801400Z 
+2026-12-14T03:16:08.6802000Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-project-headers.hmap (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6802840Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6803470Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-project-headers.hmap
+2026-12-14T03:16:08.6803990Z 
+2026-12-14T03:16:08.6804600Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-own-target-headers.hmap (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6805460Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6806120Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-own-target-headers.hmap
+2026-12-14T03:16:08.6806710Z 
+2026-12-14T03:16:08.6807840Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-generated-files.hmap (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6808740Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6809320Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-generated-files.hmap
+2026-12-14T03:16:08.6810530Z 
+2026-12-14T03:16:08.6811160Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-target-headers.hmap (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6812030Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6813040Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-target-headers.hmap
+2026-12-14T03:16:08.6813720Z 
+2026-12-14T03:16:08.6814390Z WriteAuxiliaryFile /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-non-framework-target-headers.hmap (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6815470Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6816200Z     write-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-non-framework-target-headers.hmap
+2026-12-14T03:16:08.6816820Z 
+2026-12-14T03:16:08.6817310Z MkDir /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6818130Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6818630Z     /bin/mkdir -p /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app
+2026-12-14T03:16:08.6819050Z 
+2026-12-14T03:16:08.6819780Z ProcessInfoPlistFile /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Info.plist /Users/runner/work/netpulse/netpulse/NetPulse/Info.plist (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6820710Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6822350Z     builtin-infoPlistUtility /Users/runner/work/netpulse/netpulse/NetPulse/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Info.plist
+2026-12-14T03:16:08.6824180Z 
+2026-12-14T03:16:08.6824580Z SwiftDriver NetPulse normal arm64 com.apple.xcode.tools.swift.compiler (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:08.6825960Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:08.6840890Z     builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name NetPulse -O -whole-module-optimization @/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios17.0 -g -module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -F /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/netpulse/netpulse/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-generated-files.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-own-target-headers.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-project-headers.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-Swift.h -working-directory /Users/runner/work/netpulse/netpulse -no-emit-module-separately-wmo
+2026-12-14T03:16:10.7110190Z 
+2026-12-14T03:16:10.7123430Z SwiftDriver\ Compilation NetPulse normal arm64 com.apple.xcode.tools.swift.compiler (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:10.7124380Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:10.7144760Z     builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name NetPulse -O -whole-module-optimization @/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios17.0 -g -module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -F /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/netpulse/netpulse/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-generated-files.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-own-target-headers.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-project-headers.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-Swift.h -working-directory /Users/runner/work/netpulse/netpulse -no-emit-module-separately-wmo
+2026-12-14T03:16:10.7171520Z 
+2026-12-14T03:16:10.7474940Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdarg-2BPI41301FGZCNLCZZT1AJ0F5.pcm
+2026-12-14T03:16:10.9510500Z 
+2026-12-14T03:16:10.9511500Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_AvailabilityInternal-C8NVPZVLBF4KFUEHNPZTT7XBE.pcm
+2026-12-14T03:16:10.9512220Z 
+2026-12-14T03:16:10.9512770Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_SwiftConcurrencyShims-ARVTQCI94X06DDO8KSZVTGC00.pcm
+2026-12-14T03:16:10.9513510Z 
+2026-12-14T03:16:10.9513970Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdbool-9O57IT3UGTSG81TAPHQ9YKQ47.pcm
+2026-12-14T03:16:11.0257190Z 
+2026-12-14T03:16:11.0278610Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ptrcheck-DCXIHG70WF7NKVO636FWK67F.pcm
+2026-12-14T03:16:11.0283550Z 
+2026-12-14T03:16:11.0287610Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/SwiftShims-AW700V1AVRYS14MMLQJO0NREO.pcm
+2026-12-14T03:16:11.0942320Z 
+2026-12-14T03:16:11.1009280Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stddef-59H7FDIVZUSPWPYSO2TWLGEM8.pcm
+2026-12-14T03:16:11.1010300Z 
+2026-12-14T03:16:11.1011110Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_float-135IXIZPW8X5LH9H07CWTGJTF.pcm
+2026-12-14T03:16:11.1012660Z 
+2026-12-14T03:16:11.1037020Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_DarwinFoundation1-D1IC939NMAI84A5P8RD731XWH.pcm
+2026-12-14T03:16:11.1891630Z 
+2026-12-14T03:16:11.1893810Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ptrauth-LUQS82X79UZ486QDD073X57.pcm
+2026-12-14T03:16:11.1898170Z 
+2026-12-14T03:16:11.1898810Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/DeveloperToolsSupport-2147JTIFMI8WP0WVSOT0DRQ7A.pcm
+2026-12-14T03:16:11.1899600Z 
+2026-12-14T03:16:11.1900140Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_DarwinFoundation2-98OEHHAKTOQ04LK4L5YBU1AHD.pcm
+2026-12-14T03:16:11.3446320Z 
+2026-12-14T03:16:11.3454520Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ExtensionFoundation-90PFOVSJP50SYX2HS4KZMBJA2.pcm
+2026-12-14T03:16:11.3455240Z 
+2026-12-14T03:16:11.3455890Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_limits-DFF0ZZV65RCUK7PUTE0AW9RR2.pcm
+2026-12-14T03:16:11.3456940Z 
+2026-12-14T03:16:11.3457430Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_tgmath-E5TWURWBHSOZ1U5NL1Z6S2LWU.pcm
+2026-12-14T03:16:11.3995970Z 
+2026-12-14T03:16:11.3999070Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/sys_types-C7AKK3JNGHRJNCSLBQSCI9A2R.pcm
+2026-12-14T03:16:11.4026860Z 
+2026-12-14T03:16:11.4134970Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdint-7ODVEGZ5YQV653U0X0HT6NGDR.pcm
+2026-12-14T03:16:11.4257740Z 
+2026-12-14T03:16:11.4359740Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_intrinsics-DPAMXKFM5K9E8VF4TZNFPW4PJ.pcm
+2026-12-14T03:16:11.7017150Z 
+2026-12-14T03:16:11.7018550Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdatomic-5KPWY9BQG10B12UPU67URVORJ.pcm
+2026-12-14T03:16:11.7019310Z 
+2026-12-14T03:16:11.7020480Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_DarwinFoundation3-7NHOLY338QQ2PGW8FE5GPL6HM.pcm
+2026-12-14T03:16:11.7027940Z 
+2026-12-14T03:16:11.7028630Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_inttypes-DYAFYKZM0XJP4UU7URZKR2IKH.pcm
+2026-12-14T03:16:11.7029220Z 
+2026-12-14T03:16:11.7029850Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Darwin-866LOG6OT7I10AY38SRRUAN0O.pcm
+2026-12-14T03:16:12.0308020Z 
+2026-12-14T03:16:12.0317170Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/simd-9HE5Z8B7NNP3E79JP7WHQE3IW.pcm
+2026-12-14T03:16:12.3636370Z 
+2026-12-14T03:16:12.3670710Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/MachO-1I1B44Y2CNG7Z8VMMMO5GCB7W.pcm
+2026-12-14T03:16:12.3778620Z 
+2026-12-14T03:16:12.3880040Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ObjectiveC-IC5SOAJDHROOPLSRLZ2GF3J3.pcm
+2026-12-14T03:16:12.3964090Z 
+2026-12-14T03:16:12.3969200Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/os_object-9V52GFD51JD9MEBOY8RITABTA.pcm
+2026-12-14T03:16:12.4070350Z 
+2026-12-14T03:16:12.4127080Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/os_workgroup-3NZ0H9R9FMXVFOX4V2BCIGO00.pcm
+2026-12-14T03:16:12.4137650Z 
+2026-12-14T03:16:12.4198350Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Spatial-F3X6E7IOBE8TC0KBNIJZ7KRQR.pcm
+2026-12-14T03:16:12.9074030Z 
+2026-12-14T03:16:12.9206140Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Dispatch-DVXODGGLMWV5N058C1FD07R72.pcm
+2026-12-14T03:16:12.9313130Z 
+2026-12-14T03:16:12.9435970Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/dnssd-4KHLS8ETP2Q641KXRKHON7XQ3.pcm
+2026-12-14T03:16:12.9538920Z 
+2026-12-14T03:16:12.9640880Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreFoundation-8CP05G9E7R818XMQ8MDK41RHY.pcm
+2026-12-14T03:16:12.9742190Z 
+2026-12-14T03:16:12.9848180Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/XPC-4N23B6A1Q38C4UPZ1OQEXLEJI.pcm
+2026-12-14T03:16:12.9950810Z 
+2026-12-14T03:16:13.0023380Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/os-4H02P71ZEOOK4ZM7LHYUZGQB9.pcm
+2026-12-14T03:16:13.0091420Z 
+2026-12-14T03:16:13.0093020Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreGraphics-3ASBOKIQZBBEJ0WC6WEGOUHQ1.pcm
+2026-12-14T03:16:13.0093950Z 
+2026-12-14T03:16:13.0094710Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Security-EK1Y7BUGBNUJXXNWWUTMHOWNH.pcm
+2026-12-14T03:16:13.0107660Z 
+2026-12-14T03:16:13.0108310Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CFNetwork-7H016XTGZOGQA1PNFINHUSETY.pcm
+2026-12-14T03:16:13.0109430Z 
+2026-12-14T03:16:13.0109950Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ImageIO-B705F7YIVWV08RPXH0VUOD2ZC.pcm
+2026-12-14T03:16:13.0111040Z 
+2026-12-14T03:16:13.0111540Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreText-6EVFK463P3E65I3ZSZ9HJWDRS.pcm
+2026-12-14T03:16:13.0251540Z 
+2026-12-14T03:16:13.0252480Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Foundation-9QVG1SKXAYRAS5CPD5NNS2M9N.pcm
+2026-12-14T03:16:13.2632590Z 
+2026-12-14T03:16:13.2637880Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreTransferable-2379F0ZLG71BT954F9KBSHGSD.pcm
+2026-12-14T03:16:13.3206920Z 
+2026-12-14T03:16:13.3310980Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Network-5MU95SZXUZJSIS72JMSI40MR8.pcm
+2026-12-14T03:16:13.3965250Z 
+2026-12-14T03:16:13.4037480Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_LocationEssentials-6ZR2AA47D7V4WYWJAABSIOYR7.pcm
+2026-12-14T03:16:13.4139110Z 
+2026-12-14T03:16:13.4189760Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/FileProvider-3QFBTN0J58EG6T3B41129RS03.pcm
+2026-12-14T03:16:13.4336990Z 
+2026-12-14T03:16:13.4448400Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/OSLog-1HG5GLFFGKNA94QBOERJFA7ZS.pcm
+2026-12-14T03:16:13.4555970Z 
+2026-12-14T03:16:13.4608830Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Symbols-9QK7XFBHOSOA3S5XAE34RJVR3.pcm
+2026-12-14T03:16:13.4711710Z 
+2026-12-14T03:16:13.4820700Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreTelephony-8Z570PO6MQGVQOYKDTY7AEFXW.pcm
+2026-12-14T03:16:13.4922310Z 
+2026-12-14T03:16:13.5035740Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UserNotifications-2F0UP4OMMCF8B7SU2EAEEH2OG.pcm
+2026-12-14T03:16:13.5205900Z 
+2026-12-14T03:16:13.5307930Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreLocation-1RQVBVII87TONDDWLV0OLBQHY.pcm
+2026-12-14T03:16:13.5513890Z 
+2026-12-14T03:16:13.5586200Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/NetworkExtension-AYILSHH5SF47BSLKTK84PRXW6.pcm
+2026-12-14T03:16:13.6209920Z 
+2026-12-14T03:16:13.6316410Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UniformTypeIdentifiers-AA7APADT40FZZYQYEH71XCLAL.pcm
+2026-12-14T03:16:13.6386100Z 
+2026-12-14T03:16:13.6488900Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/IOSurface-5JRHDKLBOWGN4HDBOM1468X9N.pcm
+2026-12-14T03:16:13.6551190Z 
+2026-12-14T03:16:13.6652680Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UIUtilities-CII2SK2UH17ZZ91RPCX43KOE4.pcm
+2026-12-14T03:16:13.6753880Z 
+2026-12-14T03:16:13.6864000Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreData-CE6Q8M44JYRNE8R8P77A1DIQU.pcm
+2026-12-14T03:16:13.7579980Z 
+2026-12-14T03:16:13.7691360Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Accessibility-72O9A7ZF9OWXER9CP39BO46TF.pcm
+2026-12-14T03:16:13.7793420Z 
+2026-12-14T03:16:13.7895730Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/OpenGLES-ABPOYKUI2U31VJ2KV485LZIV8.pcm
+2026-12-14T03:16:13.7897790Z 
+2026-12-14T03:16:13.7899140Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Metal-2PJZ22FEM14T1Q4J6QHPWLNP8.pcm
+2026-12-14T03:16:13.9382090Z 
+2026-12-14T03:16:13.9383180Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/DataDetection-88KWOKKGZBK8UEMOCGGZDYIBM.pcm
+2026-12-14T03:16:13.9384590Z 
+2026-12-14T03:16:13.9409330Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreVideo-D8WPY8RIJVV5FPQXQSWSYJR46.pcm
+2026-12-14T03:16:14.0080730Z 
+2026-12-14T03:16:14.0086700Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreImage-B4XI68NPE43A7N3T6X5W5TJB1.pcm
+2026-12-14T03:16:14.1299620Z 
+2026-12-14T03:16:14.1302230Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/QuartzCore-B47LBQADIC5ASZQHBG7J1NBNL.pcm
+2026-12-14T03:16:14.1303020Z 
+2026-12-14T03:16:14.1303650Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/SwiftUICore-2AEMVWUHTC7JNT8MPEC5OB58K.pcm
+2026-12-14T03:16:14.1541920Z 
+2026-12-14T03:16:14.1542710Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UIKit-6UD9S8GGNCUCJC7PYZBLZMT6G.pcm
+2026-12-14T03:16:14.9168670Z 
+2026-12-14T03:16:14.9173150Z SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/SwiftUI-1WQ7WBQ3941TPKZ2PBVPHL55O.pcm
+2026-12-14T03:16:15.0096450Z 
+2026-12-14T03:16:15.0337250Z SwiftCompile normal arm64 Compiling\ AdviceView.swift,\ CellularInfo.swift,\ CellularMonitor.swift,\ CellularPathMonitor.swift,\ CellularView.swift,\ DNSProfileApplier.swift,\ DNSRacer.swift,\ DNSView.swift,\ DNSViewModel.swift,\ LatencyProbe.swift,\ MapperView.swift,\ Models.swift,\ NetPulseApp.swift,\ NodeScanner.swift,\ ProbeView.swift,\ RootView.swift,\ RouteAdvisor.swift,\ SignalMapper.swift,\ Theme.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/AdviceView.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularInfo.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularMonitor.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularPathMonitor.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/CellularView.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/DNSProfileApplier.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/DNSRacer.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/DNSView.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/DNSViewModel.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/LatencyProbe.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/MapperView.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/Models.swift /Users/runner/work/netpulse/netpulse/NetPulse/NetPulseApp.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/NodeScanner.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/ProbeView.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/RootView.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/RouteAdvisor.swift /Users/runner/work/netpulse/netpulse/NetPulse/Core/SignalMapper.swift /Users/runner/work/netpulse/netpulse/NetPulse/UI/Theme.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTelephony.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreLocation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ExtensionFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/LightweightCodeRequirements.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/NetworkExtension.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreData-CE6Q8M44JYRNE8R8P77A1DIQU.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/SwiftShims-AW700V1AVRYS14MMLQJO0NREO.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Symbols-9QK7XFBHOSOA3S5XAE34RJVR3.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdarg-2BPI41301FGZCNLCZZT1AJ0F5.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/os_object-9V52GFD51JD9MEBOY8RITABTA.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_intrinsics-DPAMXKFM5K9E8VF4TZNFPW4PJ.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UIKit-6UD9S8GGNCUCJC7PYZBLZMT6G.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreGraphics-3ASBOKIQZBBEJ0WC6WEGOUHQ1.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreLocation-1RQVBVII87TONDDWLV0OLBQHY.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UIUtilities-CII2SK2UH17ZZ91RPCX43KOE4.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/DeveloperToolsSupport-2147JTIFMI8WP0WVSOT0DRQ7A.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/SwiftUI-1WQ7WBQ3941TPKZ2PBVPHL55O.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreImage-B4XI68NPE43A7N3T6X5W5TJB1.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/NetworkExtension-AYILSHH5SF47BSLKTK84PRXW6.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_inttypes-DYAFYKZM0XJP4UU7URZKR2IKH.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_DarwinFoundation2-98OEHHAKTOQ04LK4L5YBU1AHD.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/OpenGLES-ABPOYKUI2U31VJ2KV485LZIV8.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/os-4H02P71ZEOOK4ZM7LHYUZGQB9.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UserNotifications-2F0UP4OMMCF8B7SU2EAEEH2OG.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_float-135IXIZPW8X5LH9H07CWTGJTF.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ExtensionFoundation-90PFOVSJP50SYX2HS4KZMBJA2.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ptrauth-LUQS82X79UZ486QDD073X57.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CFNetwork-7H016XTGZOGQA1PNFINHUSETY.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ImageIO-B705F7YIVWV08RPXH0VUOD2ZC.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/OSLog-1HG5GLFFGKNA94QBOERJFA7ZS.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreFoundation-8CP05G9E7R818XMQ8MDK41RHY.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Darwin-866LOG6OT7I10AY38SRRUAN0O.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/DataDetection-88KWOKKGZBK8UEMOCGGZDYIBM.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_SwiftConcurrencyShims-ARVTQCI94X06DDO8KSZVTGC00.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/QuartzCore-B47LBQADIC5ASZQHBG7J1NBNL.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/os_workgroup-3NZ0H9R9FMXVFOX4V2BCIGO00.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stddef-59H7FDIVZUSPWPYSO2TWLGEM8.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_tgmath-E5TWURWBHSOZ1U5NL1Z6S2LWU.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ObjectiveC-IC5SOAJDHROOPLSRLZ2GF3J3.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/UniformTypeIdentifiers-AA7APADT40FZZYQYEH71XCLAL.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/SwiftUICore-2AEMVWUHTC7JNT8MPEC5OB58K.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreText-6EVFK463P3E65I3ZSZ9HJWDRS.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_limits-DFF0ZZV65RCUK7PUTE0AW9RR2.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Dispatch-DVXODGGLMWV5N058C1FD07R72.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdbool-9O57IT3UGTSG81TAPHQ9YKQ47.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/simd-9HE5Z8B7NNP3E79JP7WHQE3IW.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreTransferable-2379F0ZLG71BT954F9KBSHGSD.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/IOSurface-5JRHDKLBOWGN4HDBOM1468X9N.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdint-7ODVEGZ5YQV653U0X0HT6NGDR.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Foundation-9QVG1SKXAYRAS5CPD5NNS2M9N.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_DarwinFoundation3-7NHOLY338QQ2PGW8FE5GPL6HM.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Network-5MU95SZXUZJSIS72JMSI40MR8.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_Builtin_stdatomic-5KPWY9BQG10B12UPU67URVORJ.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_LocationEssentials-6ZR2AA47D7V4WYWJAABSIOYR7.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_DarwinFoundation1-D1IC939NMAI84A5P8RD731XWH.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Accessibility-72O9A7ZF9OWXER9CP39BO46TF.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Metal-2PJZ22FEM14T1Q4J6QHPWLNP8.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/FileProvider-3QFBTN0J58EG6T3B41129RS03.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Spatial-F3X6E7IOBE8TC0KBNIJZ7KRQR.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/MachO-1I1B44Y2CNG7Z8VMMMO5GCB7W.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/sys_types-C7AKK3JNGHRJNCSLBQSCI9A2R.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreTelephony-8Z570PO6MQGVQOYKDTY7AEFXW.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/dnssd-4KHLS8ETP2Q641KXRKHON7XQ3.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/_AvailabilityInternal-C8NVPZVLBF4KFUEHNPZTT7XBE.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/CoreVideo-D8WPY8RIJVV5FPQXQSWSYJR46.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/XPC-4N23B6A1Q38C4UPZ1OQEXLEJI.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Security-EK1Y7BUGBNUJXXNWWUTMHOWNH.pcm /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/ptrcheck-DCXIHG70WF7NKVO636FWK67F.pcm /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-dependencies-1.json (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:15.0741330Z 
+2026-12-14T03:16:15.0742270Z CompileSwift normal arm64 (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:15.0742890Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:15.0743190Z     
+2026-12-14T03:16:23.5146900Z /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularMonitor.swift:98:30: warning: 'serviceSubscriberCellularProviders' was deprecated in iOS 16.0: Deprecated with no replacement
+2026-12-14T03:16:23.5200450Z         let providers = info.serviceSubscriberCellularProviders ?? [:]
+2026-12-14T03:16:23.5201000Z                              ^
+2026-12-14T03:16:23.5202140Z /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularMonitor.swift:107:35: warning: 'carrierName' was deprecated in iOS 16.0: Deprecated; returns '--' at some point in the future
+2026-12-14T03:16:23.5205410Z                 carrier: carrier?.carrierName ?? "—",
+2026-12-14T03:16:23.5208740Z /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularMonitor.swift:108:31: warning: 'mobileCountryCode' was deprecated in iOS 16.0: Deprecated; returns '65535' at some point in the future
+2026-12-14T03:16:23.5214410Z                 mcc: carrier?.mobileCountryCode ?? "—",
+2026-12-14T03:16:23.5216910Z /Users/runner/work/netpulse/netpulse/NetPulse/Core/CellularMonitor.swift:109:31: warning: 'mobileNetworkCode' was deprecated in iOS 16.0: Deprecated; returns '65535' at some point in the future
+2026-12-14T03:16:23.5238220Z                 mnc: carrier?.mobileNetworkCode ?? "—",
+2026-12-14T03:16:23.5240380Z 
+2026-12-14T03:16:23.5242400Z SwiftDriverJobDiscovery normal arm64 Compiling AdviceView.swift, CellularInfo.swift, CellularMonitor.swift, CellularPathMonitor.swift, CellularView.swift, DNSProfileApplier.swift, DNSRacer.swift, DNSView.swift, DNSViewModel.swift, LatencyProbe.swift, MapperView.swift, Models.swift, NetPulseApp.swift, NodeScanner.swift, ProbeView.swift, RootView.swift, RouteAdvisor.swift, SignalMapper.swift, Theme.swift (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5244650Z 
+2026-12-14T03:16:23.5256110Z SwiftDriver\ Compilation\ Requirements NetPulse normal arm64 com.apple.xcode.tools.swift.compiler (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5263440Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5289870Z     builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name NetPulse -O -whole-module-optimization @/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios17.0 -g -module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -F /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/netpulse/netpulse/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/netpulse/netpulse/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-generated-files.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-own-target-headers.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse-project-headers.hmap -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-Swift.h -working-directory /Users/runner/work/netpulse/netpulse -no-emit-module-separately-wmo
+2026-12-14T03:16:23.5317440Z 
+2026-12-14T03:16:23.5318620Z SwiftMergeGeneratedHeaders /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources/NetPulse-Swift.h /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-Swift.h (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5320020Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5321620Z     builtin-swiftHeaderTool -arch arm64 /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-Swift.h -o /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/DerivedSources/NetPulse-Swift.h
+2026-12-14T03:16:23.5322740Z 
+2026-12-14T03:16:23.5323760Z Copy /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftmodule (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5325020Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5326420Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftmodule /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/arm64-apple-ios.swiftmodule
+2026-12-14T03:16:23.5327680Z 
+2026-12-14T03:16:23.5328590Z Copy /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftdoc (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5329750Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5331100Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftdoc /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/arm64-apple-ios.swiftdoc
+2026-12-14T03:16:23.5332410Z 
+2026-12-14T03:16:23.5333430Z Copy /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.abi.json (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5334890Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5336350Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.abi.json /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/arm64-apple-ios.abi.json
+2026-12-14T03:16:23.5337540Z 
+2026-12-14T03:16:23.5338660Z Copy /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftsourceinfo (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5340000Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5341350Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftsourceinfo /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+2026-12-14T03:16:23.5342840Z 
+2026-12-14T03:16:23.5343290Z Ld /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/NetPulse normal (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:23.5344220Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:23.5350920Z     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -F/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos -filelist /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.swiftmodule @/Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse-linker-args.resp -o /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/NetPulse
+2026-12-14T03:16:24.3526550Z 
+2026-12-14T03:16:24.3577420Z GenerateDSYMFile /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app.dSYM /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/NetPulse (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.3631090Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.3639480Z     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/NetPulse -o /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app.dSYM
+2026-12-14T03:16:24.8034820Z 
+2026-12-14T03:16:24.8043960Z ExtractAppIntentsMetadata (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8044890Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.8068800Z     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.QGfdYF/Metal.xctoolchain --module-name NetPulse --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.netpulse.app --output /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app --target-triple arm64-apple-ios17.0 --binary-file /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/NetPulse --dependency-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse_dependency_info.dat --stringsdata-file /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftFileList --metadata-file-list /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/Objects-normal/arm64/NetPulse.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-14T03:16:24.8082360Z 2026-12-14 03:16:24.700 appintentsmetadataprocessor[1960:9552] Starting appintentsmetadataprocessor export
+2026-12-14T03:16:24.8083470Z 2026-12-14 03:16:24.721 appintentsmetadataprocessor[1960:9552] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-12-14T03:16:24.8084060Z 
+2026-12-14T03:16:24.8087260Z CopySwiftLibs /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8090490Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.8104730Z     builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/NetPulse --scan-folder /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Frameworks --scan-folder /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/PlugIns --scan-folder /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/SystemExtensions --scan-folder /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.QGfdYF/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+2026-12-14T03:16:24.8119710Z Ignoring --strip-bitcode because --sign was not passed
+2026-12-14T03:16:24.8122120Z 
+2026-12-14T03:16:24.8122500Z AppIntentsSSUTraining (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8123760Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.8130420Z     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Info.plist --temp-dir-path /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/ssu --bundle-id com.netpulse.app --product-path /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app --extracted-metadata-path /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Metadata.appintents --metadata-file-list /Users/runner/work/netpulse/netpulse/build/Build/Intermediates.noindex/NetPulse.build/Release-iphoneos/NetPulse.build/NetPulse.DependencyMetadataFileList --source-file /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app/Info.plist --archive-ssu-assets
+2026-12-14T03:16:24.8136550Z 2026-12-14 03:16:24.786 appintentsnltrainingprocessor[1962:9562] Parsing options for appintentsnltrainingprocessor
+2026-12-14T03:16:24.8137200Z 2026-12-14 03:16:24.789 appintentsnltrainingprocessor[1962:9562] Starting AppIntents SSU YAML Generation
+2026-12-14T03:16:24.8137900Z 2026-12-14 03:16:24.798 appintentsnltrainingprocessor[1962:9562] No AppShortcuts found - Skipping.
+2026-12-14T03:16:24.8138260Z 
+2026-12-14T03:16:24.8139270Z RegisterExecutionPolicyException /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8140010Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.8140620Z     builtin-RegisterExecutionPolicyException /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app
+2026-12-14T03:16:24.8205210Z 
+2026-12-14T03:16:24.8208020Z Validate /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8208940Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.8209880Z     builtin-validationUtility /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app -shallow-bundle -infoplist-subpath Info.plist
+2026-12-14T03:16:24.8231990Z warning: All interface orientations must be supported unless the app requires full screen. (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8232900Z 
+2026-12-14T03:16:24.8233600Z Touch /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app (in target 'NetPulse' from project 'NetPulse')
+2026-12-14T03:16:24.8234390Z     cd /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:24.8235060Z     /usr/bin/touch -c /Users/runner/work/netpulse/netpulse/build/Build/Products/Release-iphoneos/NetPulse.app
+2026-12-14T03:16:24.8452720Z 
+2026-12-14T03:16:24.9006050Z ** BUILD SUCCEEDED **
+2026-12-14T03:16:24.9114380Z 
+2026-12-14T03:16:25.0032920Z ##[group]Run APP=build/Build/Products/Release-iphoneos/NetPulse.app
+2026-12-14T03:16:25.0033460Z [36;1mAPP=build/Build/Products/Release-iphoneos/NetPulse.app[0m
+2026-12-14T03:16:25.0033830Z [36;1mif [ ! -d "$APP" ]; then[0m
+2026-12-14T03:16:25.0034090Z [36;1m  echo "App bundle not found"; exit 1[0m
+2026-12-14T03:16:25.0034410Z [36;1mfi[0m
+2026-12-14T03:16:25.0034600Z [36;1mrm -rf Payload[0m
+2026-12-14T03:16:25.0034910Z [36;1mmkdir -p Payload[0m
+2026-12-14T03:16:25.0035190Z [36;1mcp -R "$APP" Payload/[0m
+2026-12-14T03:16:25.0035530Z [36;1mzip -qry NetPulse-unsigned.ipa Payload[0m
+2026-12-14T03:16:25.0035910Z [36;1mls -lh NetPulse-unsigned.ipa[0m
+2026-12-14T03:16:25.0289100Z shell: /bin/bash -e {0}
+2026-12-14T03:16:25.0289350Z ##[endgroup]
+2026-12-14T03:16:25.2562110Z -rw-r--r--  1 runner  staff   323K Dec 14 03:16 NetPulse-unsigned.ipa
+2026-12-14T03:16:25.2871310Z ##[group]Run actions/upload-artifact@v4
+2026-12-14T03:16:25.2893020Z with:
+2026-12-14T03:16:25.2893830Z   name: NetPulse-unsigned.ipa
+2026-12-14T03:16:25.2894340Z   path: NetPulse-unsigned.ipa
+2026-12-14T03:16:25.2894660Z   if-no-files-found: error
+2026-12-14T03:16:25.2894940Z   compression-level: 6
+2026-12-14T03:16:25.2895200Z   overwrite: false
+2026-12-14T03:16:25.2895470Z   include-hidden-files: false
+2026-12-14T03:16:25.2895760Z ##[endgroup]
+2026-12-14T03:16:25.7898250Z (node:1971) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-14T03:16:25.7911910Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-14T03:16:25.8020660Z With the provided path, there will be 1 file uploaded
+2026-12-14T03:16:25.8023340Z Artifact name is valid!
+2026-12-14T03:16:25.8023840Z Root directory input is valid!
+2026-12-14T03:16:26.2441080Z Beginning upload of artifact content to blob storage
+2026-12-14T03:16:26.2944500Z (node:1971) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-14T03:16:26.8804710Z Uploaded bytes 327679
+2026-12-14T03:16:26.9637900Z Finished uploading artifact content to blob storage!
+2026-12-14T03:16:26.9645590Z SHA256 digest of uploaded artifact zip is 278ecc967365557d6e489d7b9c4c38b4fdcbc9e1368adc56039d6a21df79df5a
+2026-12-14T03:16:26.9646430Z Finalizing artifact upload
+2026-12-14T03:16:27.3747110Z Artifact NetPulse-unsigned.ipa.zip successfully finalized. Artifact ID 16712988813
+2026-12-14T03:16:27.3747790Z Artifact NetPulse-unsigned.ipa has been successfully uploaded! Final size is 327679 bytes. Artifact ID is 16712988813
+2026-12-14T03:16:27.3756300Z Artifact download URL: https://github.com/ErelicSeven/netpulse/actions/runs/49204073031/artifacts/16712988813
+2026-12-14T03:16:27.4000120Z Post job cleanup.
+2026-12-14T03:16:27.5639990Z [command]/opt/homebrew/bin/git version
+2026-12-14T03:16:27.5939100Z git version 2.56.1
+2026-12-14T03:16:27.5983380Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/966c1fc9-14f7-413b-958c-0e424631b201/.gitconfig'
+2026-12-14T03:16:27.5996560Z Temporarily overriding HOME='/Users/runner/work/_temp/966c1fc9-14f7-413b-958c-0e424631b201' before making global git config changes
+2026-12-14T03:16:27.6021770Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-14T03:16:27.6022530Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/netpulse/netpulse
+2026-12-14T03:16:27.6186170Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-14T03:16:27.6361370Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-14T03:16:27.8134830Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-14T03:16:27.8214550Z http.https://github.com/.extraheader
+2026-12-14T03:16:27.8281220Z [command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-14T03:16:27.8354140Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-14T03:16:27.9791810Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-14T03:16:27.9948140Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-14T03:16:28.1609250Z Cleaning up orphan processes
+2026-12-14T03:16:28.7264320Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

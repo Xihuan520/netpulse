@@ -1,0 +1,47 @@
+[
+  {
+    "where": "job-log-151389264565",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use a",
+    "at": "2026-12-31T20:11:46.960868+00:00"
+  },
+  {
+    "where": "artifact-16716284200",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the response body\n  -t, --template string       Format the response using a Go template\n  \n",
+    "at": "2026-12-31T20:11:48.200702+00:00"
+  },
+  {
+    "where": "job-log-151376882430",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use a",
+    "at": "2026-12-31T20:11:49.098388+00:00"
+  },
+  {
+    "where": "artifact-16714966539",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the response body\n  -t, --template string       Format the response using a Go template\n  \n",
+    "at": "2026-12-31T20:11:49.888882+00:00"
+  },
+  {
+    "where": "job-log-151368098755",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use a",
+    "at": "2026-12-31T20:11:50.850857+00:00"
+  },
+  {
+    "where": "artifact-16712988813",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the response body\n  -t, --template string       Format the response using a Go template\n  \n",
+    "at": "2026-12-31T20:11:51.588093+00:00"
+  },
+  {
+    "where": "job-log-151366773417",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use a",
+    "at": "2026-12-31T20:11:52.558703+00:00"
+  },
+  {
+    "where": "job-log-151365326639",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use a",
+    "at": "2026-12-31T20:11:54.231141+00:00"
+  },
+  {
+    "where": "job-log-151365148196",
+    "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use a",
+    "at": "2026-12-31T20:11:55.926935+00:00"
+  }
+]

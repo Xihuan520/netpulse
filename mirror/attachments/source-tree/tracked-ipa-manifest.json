@@ -1,0 +1,18 @@
+{
+  "path": "dist/NetPulse-unsigned.ipa.zip",
+  "size": 362886,
+  "sha256": "9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1",
+  "zip": {
+    "valid_zip": true,
+    "testzip_first_bad_file": null,
+    "entry_count": 1,
+    "entries": [
+      {
+        "name": "NetPulse-unsigned.ipa",
+        "size": 366213,
+        "compressed_size": 362730,
+        "crc": "4a7ae836"
+      }
+    ]
+  }
+}
