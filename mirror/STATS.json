@@ -1,0 +1,22 @@
+{
+  "upstream_default_branch": "main",
+  "upstream_description": "NetPulse - 蜂窝网络延迟与信号优化工具（iOS 17+，针对 iPhone 17 Pro / iOS 26.7）",
+  "upstream_license": null,
+  "threads": 0,
+  "issues": 0,
+  "pull_requests": 0,
+  "forks": 0,
+  "upstream_commit": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7",
+  "commits": 6,
+  "branches": 1,
+  "tags": 0,
+  "pr_git_refs": 0,
+  "external_urls": 0,
+  "attachments_downloaded": 0,
+  "attachment_failures": 0,
+  "generated_at": "2026-12-31T20:08:13.933024+00:00",
+  "release_tag": "mirror-archive-20261231-200712",
+  "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/mirror-archive-20261231-200712",
+  "failures": 6,
+  "final_target_sha": null
+}
