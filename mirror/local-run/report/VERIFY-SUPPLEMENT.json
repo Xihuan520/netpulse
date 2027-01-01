@@ -1,0 +1,201 @@
+{
+  "status": "complete",
+  "generated_at": "2026-12-31T20:18:00.515478+00:00",
+  "upstream": "ErelicSeven/netpulse",
+  "target": "Xihuan520/netpulse",
+  "release_tag": "supplement-actions-20261231-201650",
+  "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201650",
+  "upstream_sha": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7",
+  "target_sha": "7700c4e93608dabed418e5d9743b5a3569dea761",
+  "remote_main_sha": "7700c4e93608dabed418e5d9743b5a3569dea761",
+  "remote_matches_local": true,
+  "upstream_ancestor_preserved": true,
+  "bundle_verify": {
+    "returncode": 0,
+    "stdout": "The bundle contains these 7 refs:\n7700c4e93608dabed418e5d9743b5a3569dea761 refs/heads/main\n5fea3d204bc986ffbc3b1a8ba2245173405cc5e7 refs/remotes/origin/main\n205a2a2c6b3532c562aa02a82d22c686d09dc9d7 refs/remotes/target/heads/main\n7700c4e93608dabed418e5d9743b5a3569dea761 refs/remotes/target/main\n205a2a2c6b3532c562aa02a82d22c686d09dc9d7 refs/tags/mirror-archive-20261231-200712\n1b7f68f27b9b499ef0c72839ea06399238894b8a refs/tags/supplement-actions-20261231-201216\nb25fca993087a89f3c23f81c03e5ada2c02f0629 refs/tags/supplement-actions-20261231-201501\nThe bundle records a complete history.\n",
+    "stderr": "/home/user/netpulse-mirror-20261231-200712/archive/netpulse-all-refs-20261231-201650.bundle is okay\n"
+  },
+  "checksum_verify": {
+    "returncode": 0,
+    "stdout": "SUPPLEMENT.md: OK\nnetpulse-all-refs-20261231-201650.bundle: OK\nnetpulse-github-metadata-20261231-201650.tar.gz: OK\nnetpulse-source-7700c4e93608-20261231-201650.tar.gz: OK\nnetpulse_actions_supplement.py: OK\nrelease-assets/NetPulse-actions-run-49204073031-artifact-16712988813-49204073031-16712988813-NetPulse-unsigned.ipa.zip: OK\nrelease-assets/NetPulse-actions-run-49204073031-artifact-16712988813-NetPulse-run-49204073031-9a6dbab8.ipa: OK\nrelease-assets/NetPulse-actions-run-49206774271-artifact-16714966539-49206774271-16714966539-NetPulse-unsigned.ipa.zip: OK\nrelease-assets/NetPulse-actions-run-49206774271-artifact-16714966539-NetPulse-run-49206774271-d1c93426.ipa: OK\nrelease-assets/NetPulse-actions-run-49210631159-artifact-16716284200-49210631159-16716284200-NetPulse-unsigned.ipa.zip: OK\nrelease-assets/NetPulse-actions-run-49210631159-artifact-16716284200-NetPulse-run-49210631159-5fea3d20.ipa: OK\nrelease-assets/NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.ipa: OK\nrelease-assets/NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.zip: OK\n",
+    "stderr": ""
+  },
+  "missing_release_assets": [],
+  "release": {
+    "release_id": 505797469,
+    "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/supplement-actions-20261231-201650",
+    "uploaded": [
+      {
+        "name": "netpulse-source-7700c4e93608-20261231-201650.tar.gz",
+        "size": 1971157,
+        "sha256": "ad608ea39391eb9198cc6f296553be8558bc0a3b37d26a251fee4b4dbe976ba0"
+      },
+      {
+        "name": "netpulse-github-metadata-20261231-201650.tar.gz",
+        "size": 3018770,
+        "sha256": "2631685bb16afd1e058e4203ca94d329bcbba3086d3a088fd5e49c4a2ed943fb"
+      },
+      {
+        "name": "netpulse-all-refs-20261231-201650.bundle",
+        "size": 1235576,
+        "sha256": "2bd6ebfa8ffa3171c2197da3bd9e9397194f23dc1bf817ef71d02ce8b4592357"
+      },
+      {
+        "name": "SUPPLEMENT.md",
+        "size": 2898,
+        "sha256": "9886b326a72d0d874be1b3fd92bf9db156e7bc5d97fbfea1d85f66ab9b38bc63"
+      },
+      {
+        "name": "netpulse_actions_supplement.py",
+        "size": 39770,
+        "sha256": "fa639386f78ea7890dc81f9cacf1bf30eff2ffd873617d13b66c5f46f01cc0de"
+      },
+      {
+        "name": "NetPulse-actions-run-49204073031-artifact-16712988813-49204073031-16712988813-NetPulse-unsigned.ipa.zip",
+        "size": 327679,
+        "sha256": "278ecc967365557d6e489d7b9c4c38b4fdcbc9e1368adc56039d6a21df79df5a"
+      },
+      {
+        "name": "NetPulse-actions-run-49204073031-artifact-16712988813-NetPulse-run-49204073031-9a6dbab8.ipa",
+        "size": 331091,
+        "sha256": "5683f313e68857ad859df310e182062f008fba5467c38026285a7ec0fd19eeb0"
+      },
+      {
+        "name": "NetPulse-actions-run-49206774271-artifact-16714966539-49206774271-16714966539-NetPulse-unsigned.ipa.zip",
+        "size": 362886,
+        "sha256": "9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1"
+      },
+      {
+        "name": "NetPulse-actions-run-49206774271-artifact-16714966539-NetPulse-run-49206774271-d1c93426.ipa",
+        "size": 366213,
+        "sha256": "ab77fa7b52ba948c7c8826422d4a9b8880dd051744d5c14ce65ec8ab8820418e"
+      },
+      {
+        "name": "NetPulse-actions-run-49210631159-artifact-16716284200-49210631159-16716284200-NetPulse-unsigned.ipa.zip",
+        "size": 393761,
+        "sha256": "06132f521528981b3f8abf161df3b406b27313562577f1070630fcb173684319"
+      },
+      {
+        "name": "NetPulse-actions-run-49210631159-artifact-16716284200-NetPulse-run-49210631159-5fea3d20.ipa",
+        "size": 397069,
+        "sha256": "9804e4dbbe650c7a42720c860fb27b1106769c07b3665977a9bb59b648460708"
+      },
+      {
+        "name": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.ipa",
+        "size": 366213,
+        "sha256": "ab77fa7b52ba948c7c8826422d4a9b8880dd051744d5c14ce65ec8ab8820418e"
+      },
+      {
+        "name": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.zip",
+        "size": 362886,
+        "sha256": "9e63976f190d286b6eb4caa973138b575116eb8a845351ab8fc87d21ab4c08b1"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 1878,
+        "sha256": "f47318ff45ec709bcc6c6647c1a6c9ec8463f2ea8331db52246b58573ac55f3e"
+      }
+    ],
+    "remote_assets": [
+      {
+        "id": 980027593,
+        "name": "NetPulse-actions-run-49204073031-artifact-16712988813-49204073031-16712988813-NetPulse-unsigned.ipa.zip",
+        "size": 327679,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-actions-run-49204073031-artifact-16712988813-49204073031-16712988813-NetPulse-unsigned.ipa.zip"
+      },
+      {
+        "id": 980027780,
+        "name": "NetPulse-actions-run-49204073031-artifact-16712988813-NetPulse-run-49204073031-9a6dbab8.ipa",
+        "size": 331091,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-actions-run-49204073031-artifact-16712988813-NetPulse-run-49204073031-9a6dbab8.ipa"
+      },
+      {
+        "id": 980027969,
+        "name": "NetPulse-actions-run-49206774271-artifact-16714966539-49206774271-16714966539-NetPulse-unsigned.ipa.zip",
+        "size": 362886,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-actions-run-49206774271-artifact-16714966539-49206774271-16714966539-NetPulse-unsigned.ipa.zip"
+      },
+      {
+        "id": 980028104,
+        "name": "NetPulse-actions-run-49206774271-artifact-16714966539-NetPulse-run-49206774271-d1c93426.ipa",
+        "size": 366213,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-actions-run-49206774271-artifact-16714966539-NetPulse-run-49206774271-d1c93426.ipa"
+      },
+      {
+        "id": 980028336,
+        "name": "NetPulse-actions-run-49210631159-artifact-16716284200-49210631159-16716284200-NetPulse-unsigned.ipa.zip",
+        "size": 393761,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-actions-run-49210631159-artifact-16716284200-49210631159-16716284200-NetPulse-unsigned.ipa.zip"
+      },
+      {
+        "id": 980028487,
+        "name": "NetPulse-actions-run-49210631159-artifact-16716284200-NetPulse-run-49210631159-5fea3d20.ipa",
+        "size": 397069,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-actions-run-49210631159-artifact-16716284200-NetPulse-run-49210631159-5fea3d20.ipa"
+      },
+      {
+        "id": 980027069,
+        "name": "netpulse-all-refs-20261231-201650.bundle",
+        "size": 1235576,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/netpulse-all-refs-20261231-201650.bundle"
+      },
+      {
+        "id": 980026856,
+        "name": "netpulse-github-metadata-20261231-201650.tar.gz",
+        "size": 3018770,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/netpulse-github-metadata-20261231-201650.tar.gz"
+      },
+      {
+        "id": 980026599,
+        "name": "netpulse-source-7700c4e93608-20261231-201650.tar.gz",
+        "size": 1971157,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/netpulse-source-7700c4e93608-20261231-201650.tar.gz"
+      },
+      {
+        "id": 980028713,
+        "name": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.ipa",
+        "size": 366213,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.ipa"
+      },
+      {
+        "id": 980028946,
+        "name": "NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.zip",
+        "size": 362886,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/NetPulse-unsigned.source-tree-9e63976f190d-20261231-201650.zip"
+      },
+      {
+        "id": 980027456,
+        "name": "netpulse_actions_supplement.py",
+        "size": 39770,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/netpulse_actions_supplement.py"
+      },
+      {
+        "id": 980029268,
+        "name": "SHA256SUMS.txt",
+        "size": 1878,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/SHA256SUMS.txt"
+      },
+      {
+        "id": 980027347,
+        "name": "SUPPLEMENT.md",
+        "size": 2898,
+        "sha256": null,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/supplement-actions-20261231-201650/SUPPLEMENT.md"
+      }
+    ]
+  },
+  "failures": []
+}

@@ -1,0 +1,30 @@
+[04:07:35] collecting GitHub repository metadata
+[04:07:47] WARN actions-run-49210631159: expected list from repos/ErelicSeven/netpulse/actions/runs/49210631159/jobs page 1
+[04:07:48] WARN actions-run-49206774271: expected list from repos/ErelicSeven/netpulse/actions/runs/49206774271/jobs page 1
+[04:07:49] WARN actions-run-49204073031: expected list from repos/ErelicSeven/netpulse/actions/runs/49204073031/jobs page 1
+[04:07:50] WARN actions-run-49203659879: expected list from repos/ErelicSeven/netpulse/actions/runs/49203659879/jobs page 1
+[04:07:51] WARN actions-run-49203204271: expected list from repos/ErelicSeven/netpulse/actions/runs/49203204271/jobs page 1
+[04:07:52] WARN actions-run-49203148541: expected list from repos/ErelicSeven/netpulse/actions/runs/49203148541/jobs page 1
+[04:07:52] collecting issues, pull requests, comments, reviews and timelines
+[04:07:53] cloning/fetching all upstream Git references
+[04:07:56] creating/verifying target GitHub repository
+[04:08:01] created target Xihuan520/netpulse
+[04:08:08] preparing working tree
+[04:08:12] checking/archiving wiki
+[04:08:13] scanning tracked source files for external links and attachments
+[04:08:13] found 0 URLs; 0 likely attachments
+[04:08:13] committing mirror metadata to target
+[04:08:17] pushed target commit f608059f729c10c58100a363a82c034e6005fb44
+[04:08:17] committing mirror metadata to target
+[04:08:20] pushed target commit 205a2a2c6b3532c562aa02a82d22c686d09dc9d7
+[04:08:20] creating source, metadata and Git bundle archives
+[04:08:22] creating release mirror-archive-20261231-200712
+[04:08:25] uploading netpulse-source-205a2a2c6b35-20261231-200712.tar.gz (399960 bytes)
+[04:08:28] uploading netpulse-github-metadata-20261231-200712.tar.gz (25784 bytes)
+[04:08:30] uploading netpulse-all-refs-20261231-200712.bundle (770762 bytes)
+[04:08:33] uploading MIRROR.md (2973 bytes)
+[04:08:35] uploading netpulse_full_mirror.py (55171 bytes)
+[04:08:37] uploading SHA256SUMS.txt (505 bytes)
+[04:08:40] verifying refs, bundle, checksums and release assets
+[04:08:45] done: completed_with_warnings https://github.com/Xihuan520/netpulse/releases/tag/mirror-archive-20261231-200712
+[04:08:45] completed with warnings; see VERIFY.json

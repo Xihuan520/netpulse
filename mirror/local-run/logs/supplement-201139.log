@@ -1,0 +1,17 @@
+[04:11:39] collecting corrected jobs, logs and workflow artifacts
+Traceback (most recent call last):
+  File "/home/user/netpulse-mirror-20261231-200712/scripts/netpulse_actions_supplement.py", line 754, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/user/netpulse-mirror-20261231-200712/scripts/netpulse_actions_supplement.py", line 749, in main
+    report = Supplement(args).run()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/netpulse-mirror-20261231-200712/scripts/netpulse_actions_supplement.py", line 700, in run
+    actions_summary = self.collect_actions()
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/netpulse-mirror-20261231-200712/scripts/netpulse_actions_supplement.py", line 242, in collect_actions
+    all_artifacts = gh_paged(f"repos/{self.up}/actions/artifacts")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/netpulse-mirror-20261231-200712/scripts/netpulse_actions_supplement.py", line 94, in gh_paged
+    raise RuntimeError(f"expected list from {path} page {page}: {type(data)}")
+RuntimeError: expected list from repos/ErelicSeven/netpulse/actions/artifacts page 1: <class 'dict'>

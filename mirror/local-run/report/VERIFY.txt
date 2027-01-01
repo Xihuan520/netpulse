@@ -1,0 +1,159 @@
+{
+  "status": "completed_with_warnings",
+  "generated_at": "2026-12-31T20:08:41.538909+00:00",
+  "upstream": "ErelicSeven/netpulse",
+  "target": "Xihuan520/netpulse",
+  "run_dir": "/home/user/netpulse-mirror-20261231-200712",
+  "release_tag": "mirror-archive-20261231-200712",
+  "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/mirror-archive-20261231-200712",
+  "upstream_sha": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7",
+  "target_sha": "205a2a2c6b3532c562aa02a82d22c686d09dc9d7",
+  "default_branch": "main",
+  "counts": {
+    "upstream_default_branch": "main",
+    "upstream_description": "NetPulse - 蜂窝网络延迟与信号优化工具（iOS 17+，针对 iPhone 17 Pro / iOS 26.7）",
+    "upstream_license": null,
+    "threads": 0,
+    "issues": 0,
+    "pull_requests": 0,
+    "forks": 0,
+    "upstream_commit": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7",
+    "commits": 6,
+    "branches": 1,
+    "tags": 0,
+    "pr_git_refs": 0,
+    "external_urls": 0,
+    "attachments_downloaded": 0,
+    "attachment_failures": 0
+  },
+  "refs": {
+    "compared": 1,
+    "mismatches": [
+      {
+        "ref": "refs/heads/main",
+        "local": "5fea3d204bc986ffbc3b1a8ba2245173405cc5e7",
+        "remote": null
+      }
+    ],
+    "remote_count": 1,
+    "local_count": 4
+  },
+  "ancestor_preserved": false,
+  "bundle_verify": {
+    "returncode": 0,
+    "stdout": "The bundle contains these 4 refs:\n5fea3d204bc986ffbc3b1a8ba2245173405cc5e7 refs/heads/main\n5fea3d204bc986ffbc3b1a8ba2245173405cc5e7 refs/remotes/origin/main\n205a2a2c6b3532c562aa02a82d22c686d09dc9d7 refs/remotes/target/heads/main\n205a2a2c6b3532c562aa02a82d22c686d09dc9d7 refs/remotes/target/main\nThe bundle records a complete history.\n",
+    "stderr": "/home/user/netpulse-mirror-20261231-200712/archive/netpulse-all-refs-20261231-200712.bundle is okay\n"
+  },
+  "checksum_verify": {
+    "returncode": 0,
+    "stdout": "MIRROR.md: OK\nnetpulse-all-refs-20261231-200712.bundle: OK\nnetpulse-github-metadata-20261231-200712.tar.gz: OK\nnetpulse-source-205a2a2c6b35-20261231-200712.tar.gz: OK\nnetpulse_full_mirror.py: OK\n",
+    "stderr": ""
+  },
+  "release": {
+    "release_id": 505789745,
+    "release_url": "https://github.com/Xihuan520/netpulse/releases/tag/mirror-archive-20261231-200712",
+    "uploaded": [
+      {
+        "name": "netpulse-source-205a2a2c6b35-20261231-200712.tar.gz",
+        "size": 399960,
+        "sha256": "f21abe7725717977711304e2b4534926802aaaad0b316266518df2fc61351a59"
+      },
+      {
+        "name": "netpulse-github-metadata-20261231-200712.tar.gz",
+        "size": 25784,
+        "sha256": "de80f81afbcb58f479941020079c503ef1e4da2ab15c4111188c6252cccb46aa"
+      },
+      {
+        "name": "netpulse-all-refs-20261231-200712.bundle",
+        "size": 770762,
+        "sha256": "b73be1aa22b6ee74c68e07e17d00c7e1f847358ce1a68b469fcfba51edabe852"
+      },
+      {
+        "name": "MIRROR.md",
+        "size": 2973,
+        "sha256": "022dc479a2cc8b1e60131abd5f27ebd42290e749b04363719a7b4d5698b0d04b"
+      },
+      {
+        "name": "netpulse_full_mirror.py",
+        "size": 55171,
+        "sha256": "7940685d99cae46a9acbe581c8f699fc0f205d26abeb04d6cee0eb0a24bf8710"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 505,
+        "sha256": "8a025d532c8b9b3a34ed07c94d49902a8aaf1c974e8fbe8c0a52b9dafad16717"
+      }
+    ],
+    "remote_assets": [
+      {
+        "id": 979993601,
+        "name": "MIRROR.md",
+        "size": 2973,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/mirror-archive-20261231-200712/MIRROR.md"
+      },
+      {
+        "id": 979993395,
+        "name": "netpulse-all-refs-20261231-200712.bundle",
+        "size": 770762,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/mirror-archive-20261231-200712/netpulse-all-refs-20261231-200712.bundle"
+      },
+      {
+        "id": 979993266,
+        "name": "netpulse-github-metadata-20261231-200712.tar.gz",
+        "size": 25784,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/mirror-archive-20261231-200712/netpulse-github-metadata-20261231-200712.tar.gz"
+      },
+      {
+        "id": 979993071,
+        "name": "netpulse-source-205a2a2c6b35-20261231-200712.tar.gz",
+        "size": 399960,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/mirror-archive-20261231-200712/netpulse-source-205a2a2c6b35-20261231-200712.tar.gz"
+      },
+      {
+        "id": 979993731,
+        "name": "netpulse_full_mirror.py",
+        "size": 55171,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/mirror-archive-20261231-200712/netpulse_full_mirror.py"
+      },
+      {
+        "id": 979993874,
+        "name": "SHA256SUMS.txt",
+        "size": 505,
+        "download_url": "https://github.com/Xihuan520/netpulse/releases/download/mirror-archive-20261231-200712/SHA256SUMS.txt"
+      }
+    ]
+  },
+  "missing_release_assets": [],
+  "failures": [
+    {
+      "where": "actions-run-49210631159",
+      "error": "expected list from repos/ErelicSeven/netpulse/actions/runs/49210631159/jobs page 1",
+      "at": "2026-12-31T20:07:47.300337+00:00"
+    },
+    {
+      "where": "actions-run-49206774271",
+      "error": "expected list from repos/ErelicSeven/netpulse/actions/runs/49206774271/jobs page 1",
+      "at": "2026-12-31T20:07:48.326457+00:00"
+    },
+    {
+      "where": "actions-run-49204073031",
+      "error": "expected list from repos/ErelicSeven/netpulse/actions/runs/49204073031/jobs page 1",
+      "at": "2026-12-31T20:07:49.409694+00:00"
+    },
+    {
+      "where": "actions-run-49203659879",
+      "error": "expected list from repos/ErelicSeven/netpulse/actions/runs/49203659879/jobs page 1",
+      "at": "2026-12-31T20:07:50.436425+00:00"
+    },
+    {
+      "where": "actions-run-49203204271",
+      "error": "expected list from repos/ErelicSeven/netpulse/actions/runs/49203204271/jobs page 1",
+      "at": "2026-12-31T20:07:51.477092+00:00"
+    },
+    {
+      "where": "actions-run-49203148541",
+      "error": "expected list from repos/ErelicSeven/netpulse/actions/runs/49203148541/jobs page 1",
+      "at": "2026-12-31T20:07:52.454474+00:00"
+    }
+  ]
+}

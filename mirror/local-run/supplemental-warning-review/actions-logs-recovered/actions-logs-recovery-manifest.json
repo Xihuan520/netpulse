@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-31T21:02:10.589222+00:00",
+  "upstream": "ErelicSeven/netpulse",
+  "target": "Xihuan520/netpulse",
+  "release_tag": "mirror-archive-20261231-200712",
+  "count": 6,
+  "recovered": 6,
+  "failed": 0,
+  "records": [
+    {
+      "run_id": "49210631159",
+      "job_id": 151389264565,
+      "job_name": "build",
+      "status": "recovered",
+      "file": "49210631159-151389264565-build.log",
+      "size": 102477,
+      "sha256": "6d4a2c6e8b83d99e92d3dc46fb84e41b9150fe69ab4bd44978e52601db5f8de9",
+      "conclusion": "success",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49210631159/job/151389264565"
+    },
+    {
+      "run_id": "49206774271",
+      "job_id": 151376882430,
+      "job_name": "build",
+      "status": "recovered",
+      "file": "49206774271-151376882430-build.log",
+      "size": 91810,
+      "sha256": "a1419404a93729cd4124e37b4f1b05ea1f639db300469e4f2c75011008d5d59d",
+      "conclusion": "success",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49206774271/job/151376882430"
+    },
+    {
+      "run_id": "49204073031",
+      "job_id": 151368098755,
+      "job_name": "build",
+      "status": "recovered",
+      "file": "49204073031-151368098755-build.log",
+      "size": 101605,
+      "sha256": "56334ae584d98381fc09477b7df481558babd3194510cad2463945a75ae446a9",
+      "conclusion": "success",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49204073031/job/151368098755"
+    },
+    {
+      "run_id": "49203659879",
+      "job_id": 151366773417,
+      "job_name": "build",
+      "status": "recovered",
+      "file": "49203659879-151366773417-build.log",
+      "size": 100106,
+      "sha256": "696e7a90d61ec069b5a36651e4766fa245c5cd6c558a99737b50daf61b99b997",
+      "conclusion": "failure",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49203659879/job/151366773417"
+    },
+    {
+      "run_id": "49203204271",
+      "job_id": 151365326639,
+      "job_name": "build",
+      "status": "recovered",
+      "file": "49203204271-151365326639-build.log",
+      "size": 110640,
+      "sha256": "197fa2df6c678346eacd613952e80b7f1942fe1640773851767f490ccb5b408d",
+      "conclusion": "failure",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49203204271/job/151365326639"
+    },
+    {
+      "run_id": "49203148541",
+      "job_id": 151365148196,
+      "job_name": "build",
+      "status": "recovered",
+      "file": "49203148541-151365148196-build.log",
+      "size": 13066,
+      "sha256": "dfb577184cf83d9a307fa0e33c7eb54882c1a53407ee689c7773150ea0b5b2de",
+      "conclusion": "failure",
+      "html_url": "https://github.com/ErelicSeven/netpulse/actions/runs/49203148541/job/151365148196"
+    }
+  ]
+}
